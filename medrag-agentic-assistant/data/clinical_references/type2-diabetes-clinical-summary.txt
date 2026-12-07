@@ -1,0 +1,24 @@
+Type 2 Diabetes - Clinical Summary Guide
+
+Summary of the American Diabetes Association Standards of Care in Diabetes and FDA metformin renal-function labeling
+
+== Diagnostic Criteria ==
+Diabetes is diagnosed by any of: HbA1c of 6.5 percent (48 mmol/mol) or higher; fasting plasma glucose of 126 mg/dL (7.0 mmol/L) or higher (fasting defined as no caloric intake for at least 8 hours); 2-hour plasma glucose of 200 mg/dL (11.1 mmol/L) or higher during a 75-g oral glucose tolerance test; or, in a patient with classic symptoms of hyperglycaemia or hyperglycaemic crisis, a random plasma glucose of 200 mg/dL (11.1 mmol/L) or higher. In the absence of unequivocal hyperglycaemia, diagnosis requires two abnormal results from the same sample or in two separate samples.
+Prediabetes: HbA1c 5.7-6.4 percent (39-47 mmol/mol), fasting plasma glucose 100-125 mg/dL (impaired fasting glucose), or 2-hour OGTT glucose 140-199 mg/dL (impaired glucose tolerance).
+
+== Glycaemic Targets ==
+An HbA1c goal below 7 percent (53 mmol/mol) without significant hypoglycaemia is appropriate for many nonpregnant adults. Less stringent goals (for example below 8 percent) may be appropriate for patients with limited life expectancy or where the harms of treatment are greater than the benefits; more stringent goals may be appropriate if achievable safely. For continuous glucose monitoring, a time in range (70-180 mg/dL) above 70 percent with time below 70 mg/dL under 4 percent is recommended for most adults.
+Hypoglycaemia classification: level 1 glucose below 70 mg/dL (3.9 mmol/L) and at or above 54 mg/dL; level 2 glucose below 54 mg/dL (3.0 mmol/L); level 3 a severe event with altered mental and/or physical status requiring assistance.
+
+== Pharmacological Approach ==
+Treatment choice is person-centred and considers cardiovascular and renal comorbidities, hypoglycaemia risk, weight effects, cost and patient preferences. Metformin remains an effective, low-cost first-line glucose-lowering option for most adults with type 2 diabetes, together with lifestyle modification.
+In adults with type 2 diabetes and established atherosclerotic cardiovascular disease or high cardiovascular risk, a GLP-1 receptor agonist and/or an SGLT2 inhibitor with demonstrated cardiovascular benefit is recommended to reduce cardiovascular risk, independent of HbA1c and of metformin use.
+In adults with type 2 diabetes and heart failure, an SGLT2 inhibitor is recommended. In adults with type 2 diabetes and chronic kidney disease (for example eGFR 20-60 mL/min/1.73 m2 and/or albuminuria), an SGLT2 inhibitor is recommended to reduce CKD progression and cardiovascular events; a GLP-1 receptor agonist with proven benefit is recommended for cardiovascular risk reduction when needed.
+Insulin is indicated when there is evidence of ongoing catabolism (weight loss), symptoms of hyperglycaemia, or very high HbA1c (above 10 percent) or glucose (300 mg/dL or higher). When injectable therapy is needed, a GLP-1 receptor agonist is preferred to insulin for many patients.
+
+== Metformin and Kidney Function (FDA) ==
+In April 2016 the FDA revised metformin labeling to base renal eligibility on estimated glomerular filtration rate (eGFR) rather than serum creatinine: obtain eGFR before starting metformin and at least annually; metformin is contraindicated in patients with an eGFR below 30 mL/min/1.73 m2; starting metformin in patients with an eGFR between 30 and 45 mL/min/1.73 m2 is not recommended; in patients whose eGFR later falls below 45 mL/min/1.73 m2, assess the benefits and risks of continuing treatment; discontinue metformin if eGFR falls below 30 mL/min/1.73 m2. Metformin should be stopped at the time of or before an iodinated contrast imaging procedure in patients with eGFR between 30 and 60 mL/min/1.73 m2, a history of liver disease, alcoholism or heart failure, or those receiving intra-arterial contrast; re-evaluate eGFR 48 hours after the procedure and restart if renal function is stable.
+
+== References ==
+1. American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes-2025. Diabetes Care. 2025;48(Suppl 1).
+2. U.S. Food and Drug Administration. FDA Drug Safety Communication: FDA revises warnings regarding use of the diabetes medicine metformin in certain patients with reduced kidney function. April 8, 2016.

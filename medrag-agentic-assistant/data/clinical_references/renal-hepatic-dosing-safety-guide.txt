@@ -1,0 +1,784 @@
+Renal & Hepatic Dosing Safety Guide
+
+Verbatim renal and hepatic impairment statements compiled from current FDA drug labels (openFDA)
+
+== Purpose and Method ==
+This guide collects, verbatim, the statements about renal and hepatic impairment from the current FDA drug labels of 72 medications in this knowledge base (retrieved from the openFDA Drug Label API; compiled 2026-12-07T17:52:32.877Z). Sentences were selected automatically when they mention renal or hepatic function, creatinine clearance, eGFR, dialysis or Child-Pugh class, from the sections Use in Specific Populations, Dosage and Administration, Contraindications, Warnings and Precautions, Precautions and Clinical Pharmacology. No label text has been reworded. Always consult the full label for complete dosing tables.
+
+== General Principles of Renal and Hepatic Dose Adjustment ==
+Kidney function for drug dosing is commonly estimated with the Cockcroft-Gault creatinine clearance: CrCl (mL/min) = [(140 - age in years) x body weight in kg] / (72 x serum creatinine in mg/dL), multiplied by 0.85 for females. Many current FDA labels express renal thresholds as eGFR in mL/min/1.73 m2 instead. Hepatic impairment is usually graded with the Child-Pugh classification: class A (5-6 points, mild), class B (7-9 points, moderate) and class C (10-15 points, severe). FDA guidance for industry on pharmacokinetics in patients with impaired renal function (2020 draft revision) and impaired hepatic function (2003) describe how these label recommendations are derived.
+
+== Acetaminophen (Analgesic/NSAID) ==
+- [Use in Specific Populations] (8.5) - Hepatic Impairment: Acetaminophen injection is contraindicated in patients with severe hepatic impairment or severe active liver disease and should be used with caution in patients with hepatic impairment or active liver disease.
+- [Use in Specific Populations] ( 4 , 5.1 , 8.6 ) - Renal Impairment: In cases of severe renal impairment, longer dosing intervals and a reduced total daily dose of acetaminophen may be warranted.
+- [Use in Specific Populations] In another study, necrosis was observed in the liver and kidney of both pregnant rats and fetuses at doses approximately equal to the MHDD.
+- [Use in Specific Populations] When pregnant rats received oral acetaminophen throughout gestation at doses of 1.2 times the MHDD (based on a body surface area comparison), areas of necrosis occurred in both the liver and kidney of pregnant rats and fetuses.
+- [Use in Specific Populations] No overall differences in safety or effectiveness were observed between these subjects and younger subjects, and other reported clinical experience has not identified differences in responses between the elderly and younger patients, but greater sensitivity of some older individuals cannot be ruled out. 8.6 Patients with Hepatic Impairment Acetaminophen is contraindicated in patients with severe hepatic impairment or severe active liver disease and should be used with caution in patients with hepatic impairment or active liver disease [ see Warnings and Precautions (5.1) and Clinical Pharmacology (12) ] .
+- [Use in Specific Populations] A reduced total daily dose of acetaminophen may be warranted. 8.7 Patients with Renal Impairment In cases of severe renal impairment (creatinine clearance <= 30 mL/min), longer dosing intervals and a reduced total daily dose of acetaminophen may be warranted.
+- [Dosage and Administration] Exceeding the maximum mg/kg daily dose of acetaminophen as described in Tables 1 to 3 may result in hepatic injury, including the risk of liver failure and death.
+- [Contraindications] Acetaminophen injection is contraindicated: - in patients with known hypersensitivity to acetaminophen or to any of the excipients in the intravenous formulation. - in patients with severe hepatic impairment or severe active liver disease [see Warnings and Precautions (5.1) ] .
+Source: FDA label for ACETAMINOPHEN (SPL set_id 0f67c1bd-915b-4681-88dd-22f5154a80b3, effective 20240506).
+
+== Albuterol (Respiratory) ==
+- [Use in Specific Populations] In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy [see Warnings and Precautions ( 5.4 , 5.7 ) ].
+- [Use in Specific Populations] All beta 2 -adrenergic agonists, including albuterol, are known to be substantially excreted by the kidney, and the risk of toxic reactions may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.
+- [Clinical Pharmacology] The primary route of elimination of albuterol is through renal excretion (80% to 100%) of either the parent compound or the primary metabolite.
+- [Clinical Pharmacology] Geriatric, Pediatric, Hepatic/Renal Impairment: No pharmacokinetic studies for Albuterol Sulfate Inhalation Aerosol have been conducted in neonates or elderly subjects.
+- [Clinical Pharmacology] The effect of hepatic impairment on the pharmacokinetics of Albuterol Sulfate Inhalation Aerosol has not been evaluated.
+- [Clinical Pharmacology] The effect of renal impairment on the pharmacokinetics of albuterol was evaluated in 5 subjects with creatinine clearance of 7 to 53 mL/min, and the results were compared with those from healthy volunteers.
+- [Clinical Pharmacology] Renal disease had no effect on the half-life, but there was a 67% decline in albuterol clearance.
+Source: FDA label for ALBUTEROL SULFATE (SPL set_id 17858afa-dcdf-4612-b475-3b6baadfb639, effective 20260806).
+
+== Alendronate (Endocrine) ==
+- [Use in Specific Populations] ( 8.4 ) Alendronate sodium is not recommended in patients with renal impairment (creatinine clearance less than 35 mL/min).
+- [Use in Specific Populations] No overall differences in efficacy or safety were observed between these patients and younger patients, but greater sensitivity of some older individuals cannot be ruled out. 8.6 Renal Impairment Alendronate sodium is not recommended for patients with creatinine clearance less than 35 mL/min.
+- [Use in Specific Populations] No dosage adjustment is necessary in patients with creatinine clearance values between 35-60 mL/min [see Clinical Pharmacology ( 12.3 )] . 8.7 Hepatic Impairment As there is evidence that alendronate is not metabolized or excreted in the bile, no studies were conducted in patients with hepatic impairment.
+- [Warnings and Precautions] Risk/benefit of continuing bisphosphonate therapy should be re-evaluated in these patients and interruption of bisphosphonate therapy should be considered. 5.6 Renal Impairment Alendronate sodium is not recommended for patients with creatinine clearance less than 35 mL/min. 5.7 Glucocorticoid-Induced Osteoporosis The risk versus benefit of alendronate sodium for treatment at daily dosages of glucocorticoids less than 7.5 mg of prednisone or equivalent has not been established [see Indications and Usage ( 1.4 )] .
+- [Clinical Pharmacology] The reduction in serum phosphate may reflect not only the positive bone mineral balance due to alendronate sodium but also a decrease in renal phosphate reabsorption.
+- [Clinical Pharmacology] Following a single 10 mg intravenous dose, the renal clearance of alendronate was 71 mL/min (64, 78; 90% confidence interval [CI]), and systemic clearance did not exceed 200 mL/min.
+- [Clinical Pharmacology] Renal Impairment: Preclinical studies show that, in rats with kidney failure, increasing amounts of drug are present in plasma, kidney, spleen, and tibia.
+- [Clinical Pharmacology] Although no formal renal impairment pharmacokinetic study has been conducted in patients, it is likely that, as in animals, elimination of alendronate via the kidney will be reduced in patients with impaired renal function.
+Source: FDA label for ALENDRONATE SODIUM (SPL set_id 69f9c6f8-a8df-4ddf-8fb1-2768eb099ada, effective 20261030).
+
+== Alprazolam (CNS) ==
+- [Use in Specific Populations] Therefore, dosage reduction of alprazolam is recommended in geriatric patients [see Dosage and Administration ( 2.4 ) and Clinical Pharmacology ( 12.3 )] . 8.6 Hepatic Impairment Patients with alcoholic liver disease exhibit a longer elimination half-life (19.7 hours), compared to healthy subjects (11.4 hours).
+- [Use in Specific Populations] This may be caused by decreased clearance of alprazolam in patients with alcoholic liver disease.
+- [Use in Specific Populations] Dosage reduction of alprazolam is recommended in patients with hepatic impairment [see Dosage and Administration ( 2.4 ), Clinical Pharmacology ( 12.3 )] .
+- [Dosage and Administration] ( 2.3 , 5.2 ) See the Full Prescribing Information for the recommended dosage in geriatric patients, patients with hepatic impairment, and with use with ritonavir.
+- [Dosage and Administration] If adverse reactions occur at the recommended starting dosage, the dosage may be reduced [see Use in Specific Populations ( 8.5 ), Clinical Pharmacology ( 12.3 )] . 2.5 Dosage Recommendations in Patients with Hepatic Impairment In patients with hepatic impairment, the recommended starting oral dosage of alprazolam is 0.25 mg, given 2 or 3 times daily.
+- [Clinical Pharmacology] Patients with Hepatic Impairment The mean T 1/2 of alprazolam was 19.7 hours (range: 5.8 to 65.3 hours) in patients with alcoholic liver disease.
+- [Clinical Pharmacology] The ability of alprazolam to induce human hepatic enzyme systems has not yet been determined.
+Source: FDA label for ALPRAZOLAM (SPL set_id 0ffcdbab-17e4-4395-8155-5b6ad00be6c2, effective 20261110).
+
+== Amlodipine (Cardiovascular) ==
+- [Use in Specific Populations] In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.
+- [Dosage and Administration] ( 2.1 ) Small, fragile, or elderly patients, or patients with hepatic insufficiency may be started on 2.5 mg once daily.
+- [Dosage and Administration] Small, fragile, or elderly patients, or patients with hepatic insufficiency may be started on 2.5 mg once daily and this dose may be used when adding amlodipine besylate tablets to other antihypertensive therapy.
+- [Dosage and Administration] Angina: The recommended dose for chronic stable or vasospastic angina is 5 to 10 mg, with the lower dose suggested in the elderly and in patients with hepatic insufficiency.
+- [Warnings and Precautions] ( 5.2 ) Titrate slowly in patients with severe hepatic impairment.
+- [Warnings and Precautions] Because of the gradual onset of action, acute hypotension is unlikely. 5.2 Increased Angina or Myocardial Infarction Worsening angina and acute myocardial infarction can develop after starting or increasing the dose of amlodipine besylate tablets, particularly in patients with severe obstructive coronary artery disease. 5.3 Patients with Hepatic Failure Because amlodipine besylate tablets are extensively metabolized by the liver and the plasma elimination half-life (t 1/2 ) is 56 hours in patients with impaired hepatic function, titrate slowly when administering amlodipine to patients with severe hepatic impairment.
+- [Clinical Pharmacology] In hypertensive patients with normal renal function, therapeutic doses of amlodipine besylate tablets resulted in a decrease in renal vascular resistance and an increase in glomerular filtration rate and effective renal plasma flow without change in filtration fraction or proteinuria.
+- [Clinical Pharmacology] Amlodipine is extensively (about 90%) converted to inactive metabolites via hepatic metabolism with 10% of the parent compound and 60% of the metabolites excreted in the urine.
+Source: FDA label for AMLODIPINE BESYLATE (SPL set_id 1080fcea-a5da-499d-a855-690c13559071, effective 20260717).
+
+== Amoxicillin (Antibiotic) ==
+- [Use in Specific Populations] Because of incompletely developed renal function in neonates and young infants, the elimination of amoxicillin may be delayed.
+- [Use in Specific Populations] This drug is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function. 8.6 Dosing in Renal Impairment Amoxicillin is primarily eliminated by the kidney and dosage adjustment is usually required in patients with severe renal impairment (GFR less than 30 mL/min).
+- [Use in Specific Populations] See Dosing in Renal Impairment ( 2.5 ) for specific recommendations in patients with renal impairment.
+- [Dosage and Administration] ( 2.4 ) Reduce the dose in patients with severe renal impairment (GFR greater than 30 mL/min).
+- [Dosage and Administration] Due to incompletely developed renal function affecting elimination of amoxicillin in this age group, the recommended upper dose of amoxicillin is 30 mg/kg/day divided every 12 hours.
+- [Dosage and Administration] There are currently no dosing recommendations for pediatric patients with impaired renal function.
+- [Dosage and Administration] Please refer to clarithromycin and lansoprazole full prescribing information. 2.5 Dosage in Renal Impairment for Adults and Pediatric Patients Aged 3 Months and Older and Weight Greater than 40 kg Patients with impaired renal function do not generally require a reduction in dose unless the impairment is severe.
+Source: FDA label for AMOXICILLIN (SPL set_id 05b9b595-05d9-469f-82a3-c2bc94c50be2, effective 20261112).
+
+== Amoxicillin and Clavulanate (Antibiotic) ==
+- [Use in Specific Populations] ( 8.4 ) Renal Impairment: Dosage adjustment is recommended for severe renal impairment (GFR less than 30 mL/min).
+- [Use in Specific Populations] Because of incompletely developed renal function in neonates and young infants, the elimination of amoxicillin may be delayed; clavulanate elimination is unaltered in this age group.
+- [Use in Specific Populations] This drug is known to be substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function. 8.6 Renal Impairment Amoxicillin is primarily eliminated by the kidney and dosage adjustment is usually required in patients with severe renal impairment (GFR less than 30 mL/min).
+- [Use in Specific Populations] See Patients with Renal Impairment [see Dosage and Administration ( 2.4 )] for specific recommendations in patients with renal impairment.
+- [Dosage and Administration] The 250 mg/125 mg tablet of amoxicillin and clavulanate potassium tablets should NOT be used until the child weighs at least 40 kg, due to the different amoxicillin to clavulanic acid ratios in the 250 mg/125 mg tablet of amoxicillin and clavulanate potassium tablets versus the 250 mg/62.5 mg chewable tablet of amoxicillin and clavulanate potassium tablets (chewable). 2.4 Patients with Renal Impairment Patients with impaired renal function do not generally require a reduction in dose unless the impairment is severe.
+- [Dosage and Administration] Renal impairment patients with a glomerular filtration rate (GFR) of less than 30 mL/min should NOT receive the 875 mg dose (based on the amoxicillin component) of amoxicillin and clavulanate potassium tablets.
+- [Dosage and Administration] See dosing regimens in patients with severe renal impairment provided in Table 4.
+Source: FDA label for AMOXICILLIN AND CLAVULANATE POTASSIUM (SPL set_id 0425932a-f6e1-49a6-8480-720f179ace14, effective 20261103).
+
+== Apixaban (Anticoagulant/Antiplatelet) ==
+- [Use in Specific Populations] (8.2) Severe Hepatic Impairment: Not recommended.
+- [Use in Specific Populations] No clinically significant differences in safety or effectiveness were observed when comparing subjects in different age groups. 8.6 Renal Impairment Reduction of Risk of Stroke and Systemic Embolism in Patients with Nonvalvular Atrial Fibrillation The recommended dose is 2.5 mg twice daily in patients with at least two of the following characteristics [see Dosage and Administration (2.1) ] : age greater than or equal to 80 years body weight less than or equal to 60 kg serum creatinine greater than or equal to 1.5 mg/dL Patients with End-Stage Renal Disease on Dialysis Clinical efficacy and safety studies with ELIQUIS did not enroll patients with end-stage renal disease (ESRD) on dialysis.
+- [Use in Specific Populations] In patients with ESRD maintained on intermittent hemodialysis, administration of ELIQUIS at the usually recommended dose [see Dosage and Administration (2.1) ] will result in concentrations of apixaban and pharmacodynamic activity similar to those observed in the ARISTOTLE study [see Clinical Pharmacology (12.3) ] .
+- [Use in Specific Populations] It is not known whether these concentrations will lead to similar stroke reduction and bleeding risk in patients with ESRD on dialysis as was seen in ARISTOTLE.
+- [Use in Specific Populations] Prophylaxis of Deep Vein Thrombosis Following Hip or Knee Replacement Surgery, and Treatment of DVT and PE and Reduction in the Risk of Recurrence of DVT and PE No dose adjustment is recommended for patients with renal impairment, including those with ESRD on dialysis [see Dosage and Administration (2.1) ] .
+- [Use in Specific Populations] Clinical efficacy and safety studies with ELIQUIS did not enroll patients with ESRD on dialysis or patients with a CrCl <15 mL/min; therefore, dosing recommendations are based on pharmacokinetic and pharmacodynamic (anti-FXa activity) data in subjects with ESRD maintained on dialysis [see Clinical Pharmacology (12.3) ] . 8.7 Hepatic Impairment No dose adjustment is required in patients with mild hepatic impairment (Child-Pugh class A).
+- [Use in Specific Populations] Because patients with moderate hepatic impairment (Child-Pugh class B) may have intrinsic coagulation abnormalities and there is limited clinical experience with ELIQUIS in these patients, dosing recommendations cannot be provided [see Clinical Pharmacology (12.2) ] .
+- [Use in Specific Populations] ELIQUIS is not recommended in patients with severe hepatic impairment (Child-Pugh class C) [see Clinical Pharmacology (12.2) ] .
+Source: FDA label for APIXABAN (SPL set_id 41a133ef-e461-48ad-8221-b735bdd0ec25, effective 20260924).
+
+== Aspirin (Anticoagulant/Antiplatelet) ==
+- [Use in Specific Populations] Use of NSAIDs, including aspirin, can cause premature closure of the fetal ductus arteriosus and fetal renal dysfunction leading to oligohydramnios and, in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment Use of NSAIDs at about 20 weeks gestation or later in pregnancy has been associated with cases of fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Prostaglandins also have been shown to have an important role in fetal kidney development.
+- [Use in Specific Populations] In published animal studies, prostaglandin synthesis inhibitors have been reported to impair kidney development when administered at clinically relevant doses.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: If an NSAID is necessary at about 20 weeks gestation or later in pregnancy, limit the use to the lowest effective dose and shortest duration possible.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: Published studies and postmarketing reports describe maternal NSAID use at about 20 weeks gestation or later in pregnancy associated with fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+- [Use in Specific Populations] There have been a limited number of case reports of maternal NSAID use and neonatal renal dysfunction without oligohydramnios, some of which were irreversible.
+- [Use in Specific Populations] Some cases of neonatal renal dysfunction required treatment with invasive procedures, such as exchange transfusion or dialysis.
+Source: FDA label for BUTALBITAL, ASPIRIN, CAFFEINE AND CODEINE PHOSPHATE (SPL set_id 95a33c9b-79a6-47c7-8433-fc217950b88f, effective 20260527).
+
+== Atorvastatin (Cardiovascular) ==
+- [Use in Specific Populations] Atorvastatin crosses the rat placenta and reaches a level in fetal liver equivalent to that of maternal plasma. 8.2 Lactation Risk Summary There is no information about the presence of atorvastatin in human milk, the effects of the drug on the breastfed infant or the effects of the drug on milk production.
+- [Use in Specific Populations] Dose selection for an elderly patient should be cautious, recognizing the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy and the higher risk of myopathy.
+- [Use in Specific Populations] Monitor geriatric patients receiving atorvastatin calcium for the increased risk of myopathy [see Warnings and Precautions (5.1) and Clinical Pharmacology (12.3) ] . 8.6 Renal Impairment Renal impairment is a risk factor for myopathy and rhabdomyolysis.
+- [Use in Specific Populations] Monitor all patients with renal impairment for development of myopathy.
+- [Use in Specific Populations] Renal impairment does not affect the plasma concentrations of atorvastatin calcium, therefore there is no dosage adjustment in patients with renal impairment [see Warnings and Precautions (5.1) and Clinical Pharmacology (12.3) ] . 8.7 Hepatic Impairment In patients with chronic alcoholic liver disease, plasma concentrations of atorvastatin calcium are markedly increased.
+- [Use in Specific Populations] Atorvastatin Calcium is contraindicated in patients with acute liver failure or decompensated cirrhosis [see Contraindications (4) ] .
+- [Contraindications] Acute liver failure or decompensated cirrhosis [see Warnings and Precautions (5.3) ].
+- [Contraindications] Acute liver failure or decompensated cirrhosis ( 4 ).
+Source: FDA label for ATORVASTATIN CALCIUM (SPL set_id 10e766cc-c3fd-4584-a0d7-652c516e828c, effective 20261008).
+
+== Azithromycin (Antibiotic) ==
+- [Contraindications] ( 4.1 ) Patients with a history of cholestatic jaundice/hepatic dysfunction associated with prior use of azithromycin.
+- [Contraindications] ( 4.2 ) 4.1 Hypersensitivity Azithromycin tablets are contraindicated in patients with known hypersensitivity to azithromycin, erythromycin, any macrolide or ketolide drug. 4.2 Hepatic Dysfunction Azithromycin tablets are contraindicated in patients with a history of cholestatic jaundice/hepatic dysfunction associated with prior use of azithromycin.
+- [Warnings and Precautions] Physicians should be aware that allergic symptoms may reappear when symptomatic therapy has been discontinued. 5.2 Hepatotoxicity Abnormal liver function, hepatitis, cholestatic jaundice, hepatic necrosis, and hepatic failure have been reported, some of which have resulted in death.
+- [Clinical Pharmacology] Extensive tissue distribution was confirmed by examination of additional tissues and fluids (bone, ejaculum, prostate, ovary, uterus, salpinx, stomach, liver, and gallbladder).
+- [Clinical Pharmacology] Specific Populations Patients with Renal Impairment Azithromycin pharmacokinetics was investigated in 42 adults (21 to 85 years of age) with varying degrees of renal impairment.
+- [Clinical Pharmacology] Following the oral administration of a single 1 g dose of azithromycin (4 x 250 mg capsules), mean C max and AUC 0-120 increased by 5.1% and 4.2%, respectively, in subjects with GFR 10 to 80 mL/min compared to subjects with GFR >80 mL/min.
+- [Clinical Pharmacology] The mean C max and AUC 0-120 increased 61% and 35%, respectively, in subjects with GFR <10 mL/min compared to subjects with GFR >80 mL/min.
+- [Clinical Pharmacology] Patients with Hepatic Impairment The pharmacokinetics of azithromycin in subjects with hepatic impairment has not been established.
+Source: FDA label for AZITHROMYCIN (SPL set_id 12e39d3d-de16-4735-8897-cbf82148a3f5, effective 20261130).
+
+== Budesonide and Formoterol (Respiratory) ==
+- [Use in Specific Populations] Hepatic impairment: Monitor patients for signs of increased drug exposure.
+- [Use in Specific Populations] In an embryo-fetal development study in pregnant rabbits dosed during the period of organogenesis from gestation days 6-18, subcapsular cysts on the liver were observed in the fetuses at a dose 65,000 times the MRHDID (on a mcg/m 2 basis with a maternal oral dose of 60,000 mcg/kg/day).
+- [Use in Specific Populations] Based on available data for budesonide and formoterol fumarate dihydrate or its active components, no adjustment of dosage of budesonide and formoterol fumarate dihydrate in geriatric patients is warranted. 8.6 Hepatic Impairment Formal pharmacokinetic studies using budesonide and formoterol fumarate dihydrate have not been conducted in patients with hepatic impairment.
+- [Use in Specific Populations] However, since both budesonide and formoterol fumarate are predominantly cleared by hepatic metabolism, impairment of liver function may lead to accumulation of budesonide and formoterol fumarate in plasma.
+- [Use in Specific Populations] Therefore, patients with hepatic disease should be closely monitored. 8.7 Renal Impairment Formal pharmacokinetic studies using budesonide and formoterol fumarate dihydrate have not been conducted in patients with renal impairment.
+- [Clinical Pharmacology] This is explained by a combination of a relatively high local anti-inflammatory effect, extensive first pass hepatic degradation of orally absorbed drug (85%-95%), and the low potency of formed metabolites.
+- [Clinical Pharmacology] Metabolism Budesonide: In vitro studies with human liver homogenates have shown that budesonide was rapidly and extensively metabolized.
+- [Clinical Pharmacology] The 22R form of budesonide was preferentially cleared by the liver with systemic clearance of 1.4 L/min vs. 1.0 L/min for the 22S form.
+Source: FDA label for BUDESONIDE AND FORMOTEROL FUMARATE DIHYDRATE (SPL set_id d6cc66c9-6f97-4ea8-a787-30a048004c77, effective 20260424).
+
+== Bupropion (CNS) ==
+- [Use in Specific Populations] Bupropion is extensively metabolized in the liver to active metabolites, which are further metabolized and excreted by the kidneys.
+- [Use in Specific Populations] The risk of adverse reactions may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, it may be necessary to consider this factor in dose selection; it may be useful to monitor renal function [see Dosage and Administration ( 2.3 ), Use in Specific Populations ( 8.6 ), Clinical Pharmacology ( 12.3 )]. 8.6 Renal Impairment Consider a reduced dose and/or dosing frequency of bupropion hydrochloride extended-release tablets (SR) in patients with renal impairment (GFR: less than 90 mL per min).
+- [Use in Specific Populations] Monitor closely for adverse reactions that could indicate high bupropion or metabolite exposures [see Dosage and Administration ( 2.3 ), Clinical Pharmacology ( 12.3 )] . 8.7 Hepatic Impairment In patients with moderate to severe hepatic impairment (Child-Pugh score: 7 to 15), the maximum dose of bupropion hydrochloride extended-release tablets (SR) is 100 mg per day or 150 mg every other day.
+- [Use in Specific Populations] In patients with mild hepatic impairment (Child-Pugh score: 5 to 6), consider reducing the dose and/or frequency of dosing [see Dosage and Administration ( 2.2 ), Clinical Pharmacology ( 12.3 )] .
+- [Dosage and Administration] ( 2.1 ) Moderate to severe hepatic impairment: 100 mg daily or 150 mg every other day.
+- [Dosage and Administration] ( 2.2 , 8.7 ) Mild hepatic impairment: Consider reducing the dose and/or frequency of dosing.
+- [Dosage and Administration] ( 2.2 , 8.7 ) Renal impairment: Consider reducing the dose and/or frequency.
+Source: FDA label for BUPROPION HYDROCHLORIDE (SPL set_id 092da413-ec60-4577-ac57-51e3e42d55c9, effective 20261008).
+
+== Carvedilol (Cardiovascular) ==
+- [Dosage and Administration] Concomitant administration with a diuretic can be expected to produce additive effects and exaggerate the orthostatic component of carvedilol action. 2.4 Hepatic Impairment Carvedilol tablets should not be given to patients with severe hepatic impairment [see Contraindications (4) ] .
+- [Contraindications] Patients with severe hepatic impairment.
+- [Contraindications] ( 4 ) Severe hepatic impairment.
+- [Warnings and Precautions] Caution should be exercised in such individuals. 5.8 Deterioration of Renal Function Rarely, use of carvedilol in patients with heart failure has resulted in deterioration of renal function.
+- [Warnings and Precautions] Patients at risk appear to be those with low blood pressure (systolic blood pressure less than 100 mm Hg), ischemic heart disease and diffuse vascular disease, and/or underlying renal insufficiency.
+- [Warnings and Precautions] Renal function has returned to baseline when carvedilol was stopped.
+- [Warnings and Precautions] In patients with these risk factors, it is recommended that renal function be monitored during up-titration of carvedilol and the drug discontinued or dosage reduced if worsening of renal function occurs. 5.9 Major Surgery Chronically administered -blocking therapy should not be routinely withdrawn prior to major surgery; however, the impaired ability of the heart to respond to reflex adrenergic stimuli may augment the risks of general anesthesia and surgical procedures. 5.10 Thyrotoxicosis -adrenergic blockade may mask clinical signs of hyperthyroidism, such as tachycardia.
+- [Clinical Pharmacology] In hypertensive patients with normal renal function, therapeutic doses of carvedilol decreased renal vascular resistance with no change in glomerular filtration rate or renal plasma flow.
+Source: FDA label for CARVEDILOL (SPL set_id 0930965b-80e3-4a0c-bffc-14ac32a47894, effective 20261112).
+
+== Celecoxib (Analgesic/NSAID) ==
+- [Use in Specific Populations] ( 8.3 ) 8.1 Pregnancy Risk Summary Use of NSAIDs, including celecoxib capsules, can cause premature closure of the fetal ductus arteriosus and fetal renal dysfunction leading to oligohydramnios and, in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment Use of NSAIDs at about 20 weeks gestation or later in pregnancy has been associated with cases of fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Prostaglandins also have been shown to have an important role in fetal kidney development.
+- [Use in Specific Populations] In published animal studies, prostaglandin synthesis inhibitors have been reported to impair kidney development when administered at clinically relevant doses.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: If an NSAID is necessary at about 20 weeks gestation or later in pregnancy, limit the use to the lowest effective dose and shortest duration possible.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: Published studies and postmarketing reports describe maternal NSAID use at about 20 weeks gestation or later in pregnancy associated with fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+- [Use in Specific Populations] There have been a limited number of case reports of maternal NSAID use and neonatal renal dysfunction without oligohydramnios, some of which were irreversible.
+- [Use in Specific Populations] Some cases of neonatal renal dysfunction required treatment with invasive procedures, such as exchange transfusion or dialysis.
+Source: FDA label for CELECOXIB (SPL set_id 3191c9dc-bfdf-0591-e054-00144ff8d46c, effective 20261111).
+
+== Cephalexin (Antibiotic) ==
+- [Use in Specific Populations] Renal Impairment: Monitor patients longer for toxicity and drug interactions due to delayed clearance.
+- [Use in Specific Populations] This drug is substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection [see Warnings and Precautions (5.4) ]. 8.6 Renal Impairment Cephalexin should be administered with careful monitoring in the presence of renal impairment (creatinine clearance < 30 mL/min, with or without dialysis).
+- [Use in Specific Populations] Under such conditions, careful clinical observation and laboratory studies including renal function monitoring should be conducted because safe dosage may be lower than that usually recommended [see Dosage and Administration (2.3) ] .
+- [Use in Specific Populations] There is insufficient information to recommend dosage adjustment for pediatric patients younger than 15 years of age with renal impairment [see Dosage and Administration (2.4)].
+- [Dosage and Administration] ( 2 ) Dosage adjustment is required in patients with severe and end stage renal disease (ESRD) defined as creatinine clearance below 30 mL/min.
+- [Dosage and Administration] Cephalexin capsules should only be used in children and adolescents capable of ingesting the capsule. 2.3 Recommended Dosage in Adult and Pediatric Patients at Least 15 Years of Age with Renal Impairment Administer the following dosing regimens for cephalexin capsules to patients with renal impairment [see Warnings and Precautions (5.4) and Use in Specific Populations (8.6) ] .
+- [Dosage and Administration] See Table 1 for dosage in adults and pediatric patients at least 15 years of age with renal impairment.
+Source: FDA label for CEPHALEXIN (SPL set_id 2506895d-f3e0-4be9-95cb-7a6fd44de46d, effective 20261106).
+
+== Cetirizine (Respiratory) ==
+- [Use in Specific Populations] Because of the absence of pharmacokinetic and safety information for cetirizine hydrochloride in children below 6 years of age with impaired renal or hepatic function, the use of QUZYTTIR in this impaired patient population is not recommended [see Dosage And Administration ( 2 )].
+- [Use in Specific Populations] With regard to efficacy, the clinical trials with cetirizine hydrochloride oral tablets and QUZYTTIR did not include sufficient numbers of patients aged 65 years and older to determine whether they respond differently than younger patients. 8.6 Hepatic Impairment No dosage adjustment is required in patients with hepatic impairment.
+- [Use in Specific Populations] Monitor for antihistaminic side effects in this patient population [see Clinical Pharmacology ( 12.3 )]. 8.7 Renal Impairment No dosage adjustment is required in patients with moderate and severe renal impairment and in patients on dialysis.
+- [Dosage and Administration] QUZYTTIR is not recommended in pediatric patients less than 6 years of age with impaired renal or hepatic function [see Pediatric Use ( 8.4 )].
+- [Clinical Pharmacology] The decrease in cetirizine clearance in these elderly volunteers may be related to decreased renal function.
+- [Clinical Pharmacology] Patients with Renal Impairment: The kinetics of cetirizine were studied following multiple, oral, 10-mg daily doses of cetirizine hydrochloride for 7 days in 7 normal volunteers (creatine clearance 89-128 mL/min), 8 patients with mild renal function impairment (creatinine clearance 42-77 mL/min) and 7 patients with moderate renal function impairment (creatine clearance 11-31 mL/min).
+- [Clinical Pharmacology] Patients on hemodialysis (n =5) given a single, 10-mg oral dose of cetirizine hydrochloride had a 3-fold increase in half-life and a 70% decrease in clearance compared to normal volunteers.
+- [Clinical Pharmacology] Less than 10% of the administered dose was removed during the single dialysis session.
+Source: FDA label for CETIRIZINE HYDROCHLORIDE (SPL set_id 573770f6-b76e-f6ba-e063-6294a90aa54d, effective 20260922).
+
+== Ciprofloxacin (Antibiotic) ==
+- [Use in Specific Populations] Ciprofloxacin is known to be substantially excreted by the kidney, and the risk of adverse reactions may be greater in patients with impaired renal function.
+- [Use in Specific Populations] No alteration of dosage is necessary for patients greater than 65 years of age with normal renal function.
+- [Use in Specific Populations] However, since some older individuals experience reduced renal function by virtue of their advanced age, care should be taken in dose selection for elderly patients, and renal function monitoring may be useful in these patients [ see Dosage and Administration (2.3) and Clinical Pharmacology (12.3) ].
+- [Use in Specific Populations] Therefore, precaution should be taken when using ciprofloxacin with concomitant drugs that can result in prolongation of the QT interval (for example, class IA or class III antiarrhythmics) or in patients with risk factors for torsade de pointes (for example, known QT prolongation, uncorrected hypokalemia) [ see Warnings and Precautions (5.12) ]. 8.6 Renal Impairment Ciprofloxacin is eliminated primarily by renal excretion; however, the drug is also metabolized and partially cleared through the biliary system of the liver and through the intestine.
+- [Use in Specific Populations] These alternative pathways of drug elimination appear to compensate for the reduced renal excretion in patients with renal impairment.
+- [Use in Specific Populations] Nonetheless, some modification of dosage is recommended, particularly for patients with severe renal dysfunction [see Dosage and Administration (2.3) and Clinical Pharmacology (12.3) ]. 8.7 Hepatic Impairment In preliminary studies in patients with stable chronic liver cirrhosis, no significant changes in ciprofloxacin pharmacokinetics have been observed.
+- [Use in Specific Populations] The pharmacokinetics of ciprofloxacin in patients with acute hepatic insufficiency, have not been studied.
+- [Dosage and Administration] Pediatric dosage guidelines 2.3 Dosage Modifications in Patients with Renal Impairment Ciprofloxacin is eliminated primarily by renal excretion; however, the drug is also metabolized and partially cleared through the biliary system of the liver and through the intestine.
+Source: FDA label for CIPROFLOXACIN (SPL set_id 2491e6a9-3415-43b9-b31b-67331f52806a, effective 20261111).
+
+== Clindamycin (Antibiotic) ==
+- [Warnings] Nephrotoxicity Clindamycin is potentially nephrotoxic and cases with acute kidney injury have been reported.
+- [Warnings] Consider monitoring of renal function particularly in patients with pre-existing renal dysfunction or those taking concomitant nephrotoxic drugs.
+- [Warnings] In case of acute kidney injury, discontinue clindamycin hydrochloride when no other etiology is identified.
+- [Precautions] Clindamycin dosage modification is not necessary in patients with renal disease.
+- [Precautions] In patients with moderate to severe liver disease, prolongation of clindamycin half-life has been found.
+- [Precautions] Therefore, dosage modification in patients with liver disease may not be necessary.
+- [Precautions] However, periodic liver enzyme determinations should be made when treating patients with severe liver disease.
+- [Precautions] Laboratory Tests During prolonged therapy, periodic liver and kidney function tests and blood counts should be performed.
+Source: FDA label for CLINDAMYCIN HYDROCHLORIDE (SPL set_id 1dbd8448-c1e5-46df-8060-50ef82380445, effective 20261015).
+
+== Clopidogrel (Anticoagulant/Antiplatelet) ==
+- [Use in Specific Populations] No dosage adjustment is necessary in elderly patients. 8.6 Renal Impairment Experience is limited in patients with severe and moderate renal impairment [see Clinical Pharmacology ( 12.2 )] . 8.7 Hepatic Impairment No dosage adjustment is necessary in patients with hepatic impairment [see Clinical Pharmacology ( 12.2 )] .
+- [Clinical Pharmacology] Renally Impaired Patients After repeated doses of 75 mg clopidogrel per day, patients with severe renal impairment (creatinine clearance from 5 to 15 mL/min) and moderate renal impairment (creatinine clearance from 30 to 60 mL/min) showed low (25%) inhibition of ADP-induced platelet aggregation.
+- [Clinical Pharmacology] Hepatically Impaired Patients After repeated doses of 75 mg clopidogrel per day for 10 days in patients with severe hepatic impairment, inhibition of ADP-induced platelet aggregation was similar to that observed in healthy subjects.
+Source: FDA label for CLOPIDOGREL BISULFATE (SPL set_id 4cd07a3c-9673-4aa0-b76a-d79df2399ee1, effective 20261111).
+
+== Dabigatran (Anticoagulant/Antiplatelet) ==
+- [Use in Specific Populations] The risk of stroke and bleeding increases with age, but the risk-benefit profile is favorable in all age groups [see Warnings and Precautions ( 5 ), Adverse Reactions ( 6.1 ), and Clinical Studies ( 14.1 )]. 8.6 Renal Impairment Reduction of Risk of Stroke and Systemic Embolism in Non-valvular Atrial Fibrillation in Adult Patients No dose adjustment of dabigatran etexilate capsules is recommended in patients with mild or moderate renal impairment [see Clinical Pharmacology ( 12.3 )].
+- [Use in Specific Populations] Reduce the dose of dabigatran etexilate capsules in patients with severe renal impairment (CrCl 15 to 30 mL/min) [see Dosage and Administration ( 2.2 , 2.4 ) and Clinical Pharmacology ( 12.3 )].
+- [Use in Specific Populations] Dosing recommendations for patients with CrCl < 15 mL/min or on dialysis cannot be provided.
+- [Use in Specific Populations] Adjust dose appropriately in patients with renal impairment receiving concomitant P-gp inhibitors [see Warnings and Precautions ( 5.5 ), Drug Interactions ( 7.1 ), and Clinical Pharmacology ( 12.3 )].
+- [Use in Specific Populations] Treatment and Reduction in the Risk of Recurrence of Deep Venous Thrombosis and Pulmonary Embolism in Adult Patients Patients with severe renal impairment (CrCl <= 30 mL/min) were excluded from RE-COVER.
+- [Use in Specific Populations] Dosing recommendations for patients with CrCl <= 30 mL/min or on dialysis cannot be provided.
+- [Use in Specific Populations] Avoid use of dabigatran etexilate capsules with concomitant P-gp inhibitors in patients with CrCl < 50 mL/min [see Warnings and Precautions ( 5.5 ), Drug Interactions ( 7.2 ), and Clinical Pharmacology ( 12.3 )].
+- [Use in Specific Populations] Prophylaxis of Deep Vein Thrombosis and Pulmonary Embolism in Adult Patients Following Hip Replacement Surgery Patients with severe renal impairment (CrCl < 30 mL/min) were excluded from RE-NOVATE and RE-NOVATE II.
+Source: FDA label for DABIGATRAN ETEXILATE (SPL set_id e7eff2fc-3fac-4ad5-985b-2b8cc28eb84a, effective 20261106).
+
+== Dexamethasone (Endocrine) ==
+- [Warnings] Cardio-Renal Average and large doses of corticosteroids can cause elevation of blood pressure, sodium and water retention, and increased excretion of potassium.
+- [Precautions] Cardio-Renal As sodium retention with resultant edema and potassium loss may occur in patients receiving corticosteroids, these agents should be used with caution in patients with congestive heart failure, hypertension, or renal insufficiency.
+- [Precautions] There is an enhanced effect due to decreased metabolism of corticosteroids in patients with cirrhosis.
+- [Precautions] Estrogens, including oral contraceptives: Estrogens may decrease the hepatic metabolism of certain corticosteroids, thereby increasing their effect.
+- [Precautions] In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.
+Source: FDA label for DEXAMETHASONE (SPL set_id 12d19271-867b-41ae-a6d2-7e8de3637011, effective 20260424).
+
+== Diclofenac (Analgesic/NSAID) ==
+- [Use in Specific Populations] Consider withdrawal of diclofenac sodium in women who have difficulties conceiving ( 8.3 ) 8.1 Pregnancy Risk Summary Use of NSAIDs, including diclofenac sodium, can cause premature closure of the fetal ductus arteriosus and fetal renal dysfunction leading to oligohydramnios and, in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment Use of NSAIDs at about 20 weeks gestation or later in pregnancy has been associated with cases of fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Prostaglandins also have been shown to have an important role in fetal kidney development.
+- [Use in Specific Populations] In published animal studies, prostaglandin synthesis inhibitors have been reported to impair kidney development when administered at clinically relevant doses.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: If an NSAID is necessary at about 20 weeks gestation or later in pregnancy, limit the use to the lowest effective dose and shortest duration possible.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: Published studies and postmarketing reports describe maternal NSAID use at about 20 weeks gestation or later in pregnancy associated with fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+- [Use in Specific Populations] There have been a limited number of case reports of maternal NSAID use and neonatal renal dysfunction without oligohydramnios, some of which were irreversible.
+- [Use in Specific Populations] Some cases of neonatal renal dysfunction required treatment with invasive procedures, such as exchange transfusion or dialysis.
+Source: FDA label for DICLOFENAC SODIUM (SPL set_id 0379c918-1717-40ab-81cc-268116950fd5, effective 20261016).
+
+== Digoxin (Cardiovascular) ==
+- [Use in Specific Populations] However, this drug is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, which should be based on renal function, and it may be useful to monitor renal function [see Dosage and Administration (2.1)]. 8.6 Renal Impairment The clearance of digoxin can be primarily correlated with the renal function as indicated by creatinine clearance.
+- [Use in Specific Populations] Table 3 provides the usual daily maintenance dose requirements for digoxin based on creatinine clearance [see Dosage and Administration (2.3)].
+- [Use in Specific Populations] Digoxin is primarily excreted by the kidneys; therefore, patients with impaired renal function require smaller than usual maintenance doses of digoxin [see Dosage and Administration (2.3)].
+- [Use in Specific Populations] Because of the prolonged elimination half-life, a longer period of time is required to achieve an initial or new steady-state serum concentration in patients with renal impairment than in patients with normal renal function.
+- [Use in Specific Populations] If appropriate care is not taken to reduce the dose of digoxin, such patients are at high risk for toxicity, and toxic effects will last longer in such patients than in patients with normal renal function. 8.7 Hepatic Impairment Plasma digoxin concentrations in patients with acute hepatitis generally fall within the range of profiles in a group of healthy subjects. 8.8 Malabsorption The absorption of digoxin is reduced in some malabsorption conditions such as chronic diarrhea.
+- [Use in Specific Populations] Geriatric patients: Consider renal function in dosage selection, and carefully monitor for side effects.
+- [Use in Specific Populations] (8.5) Renal impairment: Digoxin is excreted by the kidneys.
+Source: FDA label for DIGOXIN (SPL set_id 98d2ad5b-9ffa-4456-9a01-567636c3a4d2, effective 20261106).
+
+== Diltiazem (Cardiovascular) ==
+- [Warnings] Acute Hepatic Injury Mild elevations of transaminases with and without concomitant elevation in alkaline phosphatase and bilirubin have been observed in clinical studies.
+- [Warnings] In rare instances, significant elevations in enzymes such as alkaline phosphatase, LDH, SGOT, SGPT, and other phenomena consistent with acute hepatic injury have been noted.
+- [Precautions] General Diltiazem hydrochloride is extensively metabolized by the liver and excreted by the kidneys and in bile.
+- [Precautions] As with any drug given over prolonged periods, laboratory parameters of renal and hepatic function should be monitored at regular intervals.
+- [Precautions] The drug should be used with caution in patients with impaired renal or hepatic function.
+- [Precautions] In subacute and chronic dog and rat studies designed to produce toxicity, high doses of diltiazem were associated with hepatic damage.
+- [Precautions] In special subacute hepatic studies, oral doses of 125 mg/kg and higher in rats were associated with histological changes in the liver which were reversible when the drug was discontinued.
+- [Precautions] In dogs, doses of 20 mg/kg were also associated with hepatic changes; however, these changes were reversible with continued dosing.
+Source: FDA label for DILTIAZEM HYDROCHLORIDE (SPL set_id 2ef6b112-d3e9-4999-a8e0-46fb40d1ad81, effective 20261001).
+
+== Doxycycline (Antibiotic) ==
+- [Dosage and Administration] Studies to date have indicated that administration of doxycycline at the usual recommended doses does not lead to excessive accumulation of doxycycline in patients with renal impairment.
+- [Warnings] Studies to date indicate that this does not occur with the use of doxycycline in patients with impaired renal function.
+- [Precautions] In long-term therapy, periodic laboratory evaluation of organ systems, including hematopoietic, renal, and hepatic studies, should be performed.
+- [Precautions] The concurrent use of tetracycline and Penthrane (R) (methoxyflurane) has been reported to result in fatal renal toxicity.
+- [Clinical Pharmacology] They are concentrated by the liver in the bile and excreted in the urine and feces at high concentrations and in a biologically active form.
+- [Clinical Pharmacology] Excretion of doxycycline by the kidney is about 40%/72 hours in individuals with normal function (creatinine clearance about 75 mL/min.).
+- [Clinical Pharmacology] This percentage excretion may fall as low as 1 to 5%/72 hours in individuals with severe renal insufficiency (creatinine clearance below 10 mL/min.).
+- [Clinical Pharmacology] Studies have shown no significant difference in serum half-life of doxycycline (range 18 to 22 hours) in individuals with normal and severely impaired renal function.
+Source: FDA label for DOXYCYCLINE HYCLATE (SPL set_id 051654c7-8ba6-44f2-842c-72f515e9b32d, effective 20260915).
+
+== Empagliflozin (Antidiabetic) ==
+- [Use in Specific Populations] ( 8.2 ) Geriatric Patients: Higher incidence of adverse reactions related to volume depletion and reduced renal function.
+- [Use in Specific Populations] ( 8.5 ) Renal Impairment: Higher incidence of adverse reactions related to reduced renal function.
+- [Use in Specific Populations] ( 8.6 ) 8.1 Pregnancy Risk Summary Based on animal data showing adverse renal effects, JARDIANCE is not recommended during the second and third trimesters of pregnancy.
+- [Use in Specific Populations] In animal studies, adverse renal changes were observed in rats when empagliflozin was administered during a period of renal development corresponding to the late second and third trimesters of human pregnancy.
+- [Use in Specific Populations] Doses approximately 13-times the maximum clinical dose caused renal pelvic and tubule dilatations that were reversible [see Data ] .
+- [Use in Specific Populations] Data Animal Data Empagliflozin dosed directly to juvenile rats from postnatal day (PND) 21 until PND 90 at doses of 1, 10, 30, and 100 mg/kg/day caused increased kidney weights and renal tubular and pelvic dilatation at 100 mg/kg/day, which approximates 13-times the maximum clinical dose of 25 mg, based on AUC.
+- [Use in Specific Populations] These outcomes occurred with drug exposure during periods of renal development in rats that correspond to the late second and third trimester of human renal development.
+- [Use in Specific Populations] Since human kidney maturation occurs in utero and during the first 2 years of life when lactational exposure may occur, there may be risk to the developing human kidney.
+Source: FDA label for EMPAGLIFLOZIN (SPL set_id 942a82a4-cbbd-4e44-9965-8d03f767912b, effective 20261124).
+
+== Enoxaparin (Anticoagulant/Antiplatelet) ==
+- [Use in Specific Populations] - Severe Renal Impairment: Adjust dose for patients with creatinine clearance <30 mL/min.
+- [Use in Specific Populations] Monitoring of geriatric patients with low body weight (<45 kg) and those predisposed to decreased renal function should be considered [ see Warnings and Precautions (2.6) and Clinical Pharmacology (12.3)].
+- [Use in Specific Populations] Pregnant women with mechanical prosthetic heart valves may be at higher risk for thromboembolism [see Warnings and Precautions (5.7)]. 8.7 Renal Impairment In patients with renal impairment, there is an increase in exposure of enoxaparin sodium injection.
+- [Use in Specific Populations] Because exposure of enoxaparin sodium injection is significantly increased in patients with severe renal impairment (creatinine clearance <30 mL/min), a dosage adjustment is recommended for therapeutic and prophylactic dosage ranges.
+- [Use in Specific Populations] No dosage adjustment is recommended in patients with creatinine clearance 30 to <50 mL/min and creatinine clearance 50 to 80 mL/min [ see Dosage and Administration (2.3) and Clinical Pharmacology (12.3)].
+- [Use in Specific Populations] In patients with renal failure, treatment with enoxaparin has been associated with the development of hyperkalemia [see Adverse Reactions (6.2)]. 8.8 Low-Weight Patients An increase in exposure of enoxaparin sodium injection with prophylactic dosages (non-weight adjusted) has been observed in low-weight women (<45 kg) and low-weight men (<57 kg).
+- [Dosage and Administration] If the last enoxaparin sodium injection subcutaneous administration was given more than 8 hours before balloon inflation, administer an intravenous bolus of 0.3 mg/kg of enoxaparin sodium injection [see Warnings and Precautions (5.2)]. 2.3 Dose Reduction for Patients with Severe Renal Impairment The recommended prophylaxis and treatment dosage regimens for patients with severe renal impairment (creatinine clearance <30 mL/min) are described in Table 1 [ see Use in Specific Populations (8.7 ) and Clinical Pharmacology (12.3)].
+- [Dosage and Administration] No dose adjustment is necessary for other indications in geriatric patients unless kidney function is impaired [ see Dosage and Administration (2.2)]. 2.5 Administration Do not administer enoxaparin sodium injection by intramuscular injection.
+Source: FDA label for ENOXAPARIN SODIUM (SPL set_id b08eb00c-b2a7-4d06-ad82-7b6c90de98aa, effective 20261124).
+
+== Escitalopram (CNS) ==
+- [Use in Specific Populations] No overall differences in safety or effectiveness were observed between these subjects and younger subjects, and other reported clinical experience has not identified differences in responses between the geriatric and younger patients, but again, greater sensitivity of some elderly individuals cannot be ruled out. 8.6 Hepatic Impairment Increased citalopram exposure occurs in patients with hepatic impairment [see Clinical Pharmacology ( 12.3 )].
+- [Use in Specific Populations] The recommended dosage of escitalopram tablets in patients with hepatic impairment is 10 mg daily [see Dosage and Administration ( 2.5 )]. 8.7 Renal Impairment Pharmacokinetics of Escitalopram tablets in patients with a creatinine clearance less than 20 mL/minute has not been evaluated.
+- [Use in Specific Populations] No dosage adjustment is necessary for patients with mild or moderate renal impairment [see Dosage and Administration ( 2.5 ), Clinical Pharmacology ( 12.3 )].
+- [Dosage and Administration] The recommended dosage for Escitalopram tablets in adults with a creatinine clearance less than 20 mL/minute has not been determined.
+- [Dosage and Administration] No dosage adjustment is necessary for patients with mild or moderate renal impairment [see Use in Specific Populations ( 8.7 )]. 2.6 Discontinuation of Treatment with Escitalopram Tablets Symptoms associated with discontinuation of escitalopram tablets and other SSRIs and SNRIs have been reported [see Warnings and Precautions ( 5.3 )].
+- [Warnings and Precautions] In subjects with hepatic impairment, clearance of racemic citalopram was decreased and plasma concentrations were increased.
+- [Warnings and Precautions] Until adequate numbers of patients with severe renal impairment have been evaluated during chronic treatment with Escitalopram tablets, however, it should be used with caution in such patients [see Dosage and Administration ( 2.5 ) and Use in Specific Populations ( 8.7 )]. 5.11 Sexual Dysfunction Use of SSRIs, including escitalopram tablets, may cause symptoms of sexual dysfunction [ see Adverse Reactions ( 6.1 ) ].
+- [Clinical Pharmacology] Elimination Biotransformation of escitalopram is mainly hepatic, with a mean terminal half-life of about 27-32 hours.
+Source: FDA label for ESCITALOPRAM (SPL set_id 253e8d6c-0c6a-4fa4-83fc-5cfbf4b08c0a, effective 20261009).
+
+== Esomeprazole (GI) ==
+- [Use in Specific Populations] No overall differences in safety and efficacy were observed between the elderly and younger individuals, and other reported clinical experience has not identified differences in responses between elderly and younger patients, but greater sensitivity of some older individuals cannot be ruled out. 8.6 Hepatic Impairment In patients with severe hepatic impairment (Child-Pugh Class C) exposure to esomeprazole substantially increased compared to healthy subjects.
+- [Use in Specific Populations] Dosage modification of esomeprazole magnesium delayed-release capsules is recommended for patients with severe hepatic impairment for the healing of EE, risk reduction of NSAID-associated gastric ulcer, H. pylori eradication to reduce the risk of duodenal ulcer recurrence, and pathological hypersecretory conditions including Zollinger-Ellison Syndrome [see Dosage and Administration ( 2.1 ), Clinical Pharmacology ( 12.3 )].
+- [Use in Specific Populations] In patients with mild to moderate liver impairment (Child-Pugh Classes A and B), no dosage adjustment is necessary.
+- [Dosage and Administration] A maximum dosage of 20 mg once daily is recommended for patients with severe liver impairment (Child-Pugh Class C) [see Use in Specific Populations (8.6) ]. 2.
+- [Dosage and Administration] A starting dosage of 20 mg twice daily is recommended for patients with severe liver impairment (Child-Pugh Class C) [see Use in Specific Populations (8.6)] . 2.2 Recommended Dosage in Pediatric Patients by Indication Table 2 shows the recommended dosage of esomeprazole magnesium delayed-release capsules in pediatric patients by indication.
+- [Warnings and Precautions] Patients may present with varying signs and symptoms from symptomatic hypersensitivity reactions to non-specific symptoms of decreased renal function (e.g., malaise, nausea, anorexia).
+- [Warnings and Precautions] In reported case series, some patients were diagnosed on biopsy and in the absence of extra-renal manifestations (e.g., fever, rash or arthralgia).
+- [Clinical Pharmacology] Elimination Metabolism Esomeprazole is extensively metabolized in the liver by the cytochrome P450 (CYP) enzyme system.
+Source: FDA label for ESOMEPRAZOLE MAGNESIUM (SPL set_id 1e92676a-6c59-796d-e063-6294a90aaab4, effective 20261125).
+
+== Famotidine (GI) ==
+- [Use in Specific Populations] Geriatric Use : Use the lowest effective dose for an elderly patient and monitor renal function.
+- [Use in Specific Populations] (2.2, 5.1, 8.5) Renal Impairment : Risk of CNS adverse reactions and QT prolongation in patients with moderate and severe renal impairment; reduce the dosage.
+- [Use in Specific Populations] In postmarketing experience, CNS adverse reactions have been reported in elderly patients with and without renal impairment receiving Famotidine [see Warnings and Precautions ( 5.1 )].
+- [Use in Specific Populations] Famotidine is known to be substantially excreted by the kidney, and the risk of adverse reactions to Famotidine may be greater in elderly patients, particularly those with impaired renal function [see Use in Specific Populations ( 8.6 )].
+- [Use in Specific Populations] In general, use the lowest effective dose of Famotidine for an elderly patient and monitor renal function [see Dosage and Administration ( 2.2 )]. 8.6 Renal Impairment CNS adverse reactions and prolonged QT intervals have been reported in patients with moderate and severe renal impairment [see Warnings and Precautions ( 5.1 )].
+- [Use in Specific Populations] The clearance of famotidine is reduced in adults with moderate and severe renal impairment compared to adults with normal renal function [see Clinical Pharmacology ( 12.3 )].
+- [Use in Specific Populations] No dosage adjustment is needed in patients with mild renal impairment (creatinine clearance greater than or equal to 60 mL/minute).
+- [Use in Specific Populations] Dosage reduction is recommended in adult and pediatric patients greater than or equal to 40 kg with moderate or severe renal impairment (creatinine clearance less than 60 mL/minute) [see Dosage and Administration ( 2.2 )].
+Source: FDA label for FAMOTIDINE (SPL set_id 09ef39a4-c6b3-4395-8211-3f551dc44830, effective 20261111).
+
+== Fluoxetine (CNS) ==
+- [Use in Specific Populations] Safety and effectiveness of fluoxetine and olanzapine in combination in patients <10 years of age for depressive episodes associated with Bipolar I Disorder have not been established ( 8.4 ) Hepatic Impairment: Lower or less frequent dosing may be appropriate in patients with cirrhosis ( 8.6 ) 8.1 Pregnancy Pregnancy Exposure Registry There is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to antidepressants during pregnancy.
+- [Use in Specific Populations] Clinical studies of olanzapine and fluoxetine in combination did not include sufficient numbers of patients >=65 years of age to determine whether they respond differently from younger patients. 8.6 Hepatic Impairment In subjects with cirrhosis of the liver, the clearances of fluoxetine and its active metabolite, norfluoxetine, were decreased, thus increasing the elimination half-lives of these substances.
+- [Use in Specific Populations] A lower or less frequent dose of fluoxetine should be used in patients with cirrhosis.
+- [Dosage and Administration] Hepatic Impairment - As with many other medications, use a lower or less frequent dosage in patients with hepatic impairment [see Clinical Pharmacology (12.4) and Use in Specific Populations (8.6) ] .
+- [Dosage and Administration] Fluoxetine and Olanzapine in Combination - Use a starting dose of oral olanzapine 2.5 mg to 5 mg with fluoxetine 20 mg for patients with a predisposition to hypotensive reactions, patients with hepatic impairment, or patients who exhibit a combination of factors that may slow the metabolism of olanzapine or fluoxetine in combination (female gender, geriatric age, non-smoking status), or those patients who may be pharmacodynamically sensitive to olanzapine.
+- [Warnings and Precautions] Although these reactions are rare, they may be serious, involving the lung, kidney, or liver.
+- [Warnings and Precautions] Such conditions include concomitant use of drugs that prolong the QT interval; hypokalemia or hypomagnesemia; recent myocardial infarction, uncompensated heart failure, bradyarrhythmias, and other significant arrhythmias; and conditions that predispose to increased fluoxetine exposure (overdose, hepatic impairment, use of CYP2D6 inhibitors, CYP2D6 poor metabolizer status, or use of other highly protein-bound drugs).
+- [Clinical Pharmacology] Metabolism - Fluoxetine is extensively metabolized in the liver to norfluoxetine and a number of other unidentified metabolites.
+Source: FDA label for FLUOXETINE HYDROCHLORIDE (SPL set_id 023cef65-c9c2-4d70-af66-198fb1b57714, effective 20261028).
+
+== Fluticasone (Respiratory) ==
+- [Use in Specific Populations] Hepatic impairment: Monitor patients for signs of increased drug exposure.
+- [Use in Specific Populations] No overall differences in safety or effectiveness were observed between these subjects and younger subjects, and other reported clinical experience has not identified differences in responses between the elderly and younger subjects, but greater sensitivity of some older individuals cannot be ruled out. 8.6 Hepatic Impairment Formal pharmacokinetic studies using fluticasone propionate DISKUS have not been conducted in patients with hepatic impairment.
+- [Use in Specific Populations] Since fluticasone propionate is predominantly cleared by hepatic metabolism, impairment of liver function may lead to accumulation of fluticasone propionate in plasma.
+- [Use in Specific Populations] Therefore, patients with hepatic disease should be closely monitored. 8.7 Renal Impairment Formal pharmacokinetic studies using fluticasone propionate DISKUS have not been conducted in patients with renal impairment.
+- [Clinical Pharmacology] Trials using oral dosing of labeled and unlabeled drug have demonstrated that the oral systemic bioavailability of fluticasone propionate is negligible (<1%), primarily due to incomplete absorption and presystemic metabolism in the gut and liver.
+- [Clinical Pharmacology] Metabolism The total clearance of fluticasone propionate is high (average, 1,093 mL/min), with renal clearance accounting for <0.02% of the total.
+- [Clinical Pharmacology] Patients with Hepatic and Renal Impairment: Formal pharmacokinetic studies using fluticasone propionate DISKUS have not been conducted in patients with hepatic or renal impairment.
+- [Clinical Pharmacology] However, since fluticasone propionate is predominantly cleared by hepatic metabolism, impairment of liver function may lead to accumulation of fluticasone propionate in plasma.
+Source: FDA label for FLUTICASONE PROPIONATE (SPL set_id 348cbd8c-edeb-499c-961d-3aeb5cc2cef1, effective 20260728).
+
+== Furosemide (Cardiovascular) ==
+- [Warnings] In patients with hepatic cirrhosis and ascites, furosemide therapy is best initiated in the hospital.
+- [Warnings] In hepatic coma and in states of electrolyte depletion, therapy should not be instituted until the basic condition is improved.
+- [Warnings] Sudden alterations of fluid and electrolyte balance in patients with cirrhosis may precipitate hepatic coma; therefore, strict observation is necessary during the period of diuresis.
+- [Warnings] If increasing azotemia and oliguria occur during treatment of severe progressive renal disease, furosemide should be discontinued.
+- [Warnings] Reports usually indicate that furosemide ototoxicity is associated with rapid injection, severe renal impairment, the use of higher than recommended doses, hypoproteinemia, or concomitant therapy with aminoglycoside antibiotics, ethacrynic acid, or other ototoxic drugs.
+- [Precautions] Hypokalemia may develop with furosemide, especially with brisk diuresis, inadequate oral electrolyte intake, when cirrhosis is present, or during concomitant use of corticosteroids, ACTH, licorice in large amounts, or prolonged use of laxatives.
+- [Precautions] In patients at high risk for radiocontrast nephropathy, furosemide can lead to a higher incidence of deterioration in renal function after receiving radiocontrast compared to high-risk patients who received only intravenous hydration prior to receiving radiocontrast.
+- [Precautions] As with many other drugs, patients should be observed regularly for the possible occurrence of blood dyscrasias, liver or kidney damage, or other idiosyncratic reactions.
+Source: FDA label for FUROSEMIDE (SPL set_id 2f547f7c-0322-465c-9764-43f955d98ab2, effective 20261102).
+
+== Gabapentin (CNS) ==
+- [Use in Specific Populations] Since gabapentin is almost exclusively eliminated by renal excretion, the larger treatment effect observed in patients >= 75 years may be a consequence of increased gabapentin exposure for a given dose that results from an age-related decrease in renal function.
+- [Use in Specific Populations] In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.
+- [Use in Specific Populations] This drug is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and dose should be adjusted based on creatinine clearance values in these patients [see Dosage and Administration (2.4 ), Adverse Reactions (6 ), and Clinical Pharmacology (12.3 )] . 8.6 Renal Impairment Dosage adjustment in adult patients with compromised renal function is necessary [see Dosage and Administration (2.3) and Clinical Pharmacology (12.3 )] .
+- [Use in Specific Populations] Pediatric patients with renal insufficiency have not been studied.
+- [Use in Specific Populations] Dosage adjustment in patients undergoing hemodialysis is necessary [see Dosage and Administration (2.3 ) and Clinical Pharmacology (12.3 )] .
+- [Dosage and Administration] The recommended dose is reached by upward titration over a period of approximately 3 days -Dose should be adjusted in patients with reduced renal function ( 2.3 , 2.4 ) 2.1 Dosage for Postherpetic Neuralgia In adults with postherpetic neuralgia, gabapentin capsules may be initiated on Day 1 as a single 300 mg dose, on Day 2 as 600 mg/day (300 mg two times a day), and on Day 3 as 900 mg/day (300 mg three times a day).
+- [Dosage and Administration] The maximum time interval between doses should not exceed 12 hours. 2.3 Dosage Adjustment in Patients with Renal Impairment Dosage adjustment in patients 12 years of age and older with renal impairment or undergoing hemodialysis is recommended, as follows (see dosing recommendations above for effective doses in each indication): TABLE 1.
+Source: FDA label for GABAPENTIN (SPL set_id 09736975-2493-4dbc-bbe0-cc56a1fec53f, effective 20260928).
+
+== Glipizide (Antidiabetic) ==
+- [Use in Specific Populations] Therefore, dosing should be conservative to avoid hypoglycemia [see Dosage and Administration (2.1) , Warnings and Precautions (5.1) and Clinical Pharmacology (12.3) ]. 8.6 Hepatic Impairment There is no information regarding the effects of hepatic impairment on the disposition of glipizide.
+- [Use in Specific Populations] However, since glipizide is highly protein bound and hepatic biotransformation is the predominant route of elimination, the pharmacokinetics and/or pharmacodynamics of glipizide may be altered in patients with hepatic impairment.
+- [Dosage and Administration] Start patients at increased risk for hypoglycemia (e.g., the elderly or patients with hepatic insufficiency) at 2.5 mg [see Use in Specific Population (8.5, 8.6) ] .
+- [Warnings and Precautions] When initiating and increasing glipizide extended-release tablets in patients who may be predisposed to hypoglycemia (e.g., the elderly, patients with renal impairment, patients on other anti-diabetic medications) start at 2.5 mg.
+- [Warnings and Precautions] Debilitated or malnourished patients, and those with adrenal, pituitary, or hepatic impairment are particularly susceptible to the hypoglycemic action of anti-diabetic medications.
+- [Clinical Pharmacology] Elimination Glipizide is eliminated primarily by hepatic biotransformation: less than 10% of a dose is excreted as unchanged drug in urine and feces; approximately 90% of a dose is excreted as biotransformation products in urine (80%) and feces (10%).
+- [Clinical Pharmacology] Renal Impairment: The pharmacokinetics of glipizide has not been evaluated in patients with varying degree of renal impairment.
+- [Clinical Pharmacology] Limited data indicates that glipizide biotransformation products may remain in circulation for a longer time in subjects with renal impairment than that seen in subjects with normal renal function.
+Source: FDA label for GLIPIZIDE (SPL set_id 0df8f606-97b3-463c-a132-338cf4630a71, effective 20261123).
+
+== Hydrochlorothiazide (Cardiovascular) ==
+- [Use in Specific Populations] Nursing mothers: Avoid use while nursing; discontinue either nursing or the drug ( 8.3 ). 8.1 Pregnancy Pregnancy Category D Use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces fetal renal function and increases fetal and neonatal morbidity, and death.
+- [Use in Specific Populations] Potential neonatal adverse effects include skull hypoplasia, anuria, hypotension, renal failure, and death.
+- [Use in Specific Populations] Because of the potential for adverse effects on the nursing infant, a decision should be made whether to discontinue nursing or discontinue volmesartan medoxomil and hydrochlorothiazide, taking into account the importance of the drug to the mother. 8.4 Pediatric Use Neonates with a history of in utero exposure to olmesartan medoxomil and hydrochlorothiazide: If oliguria or hypotension occurs, direct attention toward support of blood pressure and renal perfusion.
+- [Use in Specific Populations] Exchange transfusions or dialysis may be required as a means of reversing hypotension and substituting for disordered renal function.
+- [Use in Specific Populations] In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal or cardiac function and of concomitant diseases or other drug therapy.
+- [Use in Specific Populations] Olmesartan and hydrochlorothiazide are substantially excreted by the kidney, and the risk of toxic reactions to olmesartan medoxomil and hydrochlorothiazide may be greater in patients with impaired renal function. 8.6 Renal Impairment Safety and effectiveness of olmesartan medoxomil and hydrochlorothiazide in patients with severe renal impairment (CrCl <= 30 mL/min) have not been established.
+- [Use in Specific Populations] No dose adjustment is required in patients with mild (CrCl 60-90 mL/min) or moderate (CrCl 30-60) renal impairment. 8.7 Hepatic Impairment Olmesartan medox o mil No dose adjustment is necessary for patients with mild-to-severe liver disease.
+- [Use in Specific Populations] H ydrochlorothiazide Minor alterations of fluid and electrolyte balance may precipitate hepatic coma in patients with impaired hepatic function or progressive liver disease.
+Source: FDA label for OLMESARTAN MEDOXOMIL-HYDROCHLOROTHIAZIDE (SPL set_id 017bc6a3-5b3d-2381-e063-6394a90abece, effective 20260119).
+
+== Ibuprofen (Analgesic/NSAID) ==
+- [Warnings] Renal Effects Long-term administration of NSAIDs has resulted in renal papillary necrosis and other renal injury.
+- [Warnings] Renal toxicity has also been seen in patients in whom renal prostaglandins have a compensatory role in the maintenance of renal perfusion.
+- [Warnings] In these patients, administration of a NSAID may cause a dose dependent reduction in prostaglandin formation and, secondarily, in renal blood flow, which may precipitate overt renal decompensation.
+- [Warnings] Patients at greatest risk of this reaction are those with impaired renal function, heart failure, liver dysfunction, those taking diuretics and ACE inhibitors, and the elderly.
+- [Warnings] Advanced Renal Disease No information is available from controlled clinical studies regarding the use of Ibuprofen tablets in patients with advanced renal disease.
+- [Warnings] Therefore, treatment with Ibuprofen tablets is not recommended in these patients with advanced renal disease.
+- [Warnings] If Ibuprofen tablet therapy must be initiated, close monitoring of the patients renal function is advisable.
+- [Warnings] Oligohydramnios/Neonatal Renal Impairment Use of NSAIDs, including Ibuprofen tablets, at about 20 weeks gestation or later in pregnancy may cause fetal renal dysfunction leading to oligohydramnios and, in some cases, neonatal renal impairment.
+Source: FDA label for IBUPROFEN (SPL set_id 1b1e1578-3ff5-47a4-a53b-c19512d0f953, effective 20261028).
+
+== Insulin Glargine (Antidiabetic) ==
+- [Use in Specific Populations] Hypoglycemia may be difficult to recognize in geriatric patients. 8.6 Renal Impairment The effect of kidney impairment on the pharmacokinetics of LANTUS has not been studied.
+- [Use in Specific Populations] Some studies with human insulin have shown increased circulating levels of insulin in patients with kidney failure.
+- [Use in Specific Populations] Frequent glucose monitoring and dosage adjustment may be necessary for LANTUS in patients with kidney impairment [see Warnings and Precautions (5.3) ]. 8.7 Hepatic Impairment The effect of hepatic impairment on the pharmacokinetics of LANTUS has not been studied.
+- [Use in Specific Populations] Frequent glucose monitoring and dosage adjustment may be necessary for LANTUS in patients with hepatic impairment [see Warnings and Precautions (5.3) ] .
+- [Dosage and Administration] Dosage adjustments may be needed with changes in physical activity, changes in meal patterns (i.e., macronutrient content or timing of food intake), during acute illness, or changes in renal or hepatic function.
+- [Warnings and Precautions] Increase frequency of glucose monitoring with changes to: insulin dosage, concomitant drugs, meal pattern, physical activity; and in patients with renal or hepatic impairment and hypoglycemia unawareness.
+- [Warnings and Precautions] Patients with renal or hepatic impairment may be at higher risk of hypoglycemia [see Use in Specific Populations (8.6 , 8.7) ] .
+- [Clinical Pharmacology] Insulin and its analogs lower blood glucose by stimulating peripheral glucose uptake, especially by skeletal muscle and fat, and by inhibiting hepatic glucose production.
+Source: FDA label for INSULIN GLARGINE (SPL set_id d5e07a0c-7e14-4756-9152-9fea485d654a, effective 20261123).
+
+== Insulin Lispro (Antidiabetic) ==
+- [Use in Specific Populations] Pharmacokinetic/pharmacodynamic studies to assess the effect of age on the onset of Insulin Lispro action have not been performed. 8.6 Renal Impairment Patients with renal impairment may be at increased risk of hypoglycemia and may require more frequent Insulin Lispro dose adjustment and more frequent blood glucose monitoring [see Clinical Pharmacology ( 12.3 )] . 8.7 Hepatic Impairment Patients with hepatic impairment may be at increased risk of hypoglycemia and may require more frequent Insulin Lispro dose adjustment and more frequent blood glucose monitoring [see Clinical Pharmacology ( 12.3 )] .
+- [Dosage and Administration] Dosage modifications may be needed with changes in physical activity, changes in meal patterns (i.e., macronutrient content or timing of food intake), changes in renal or hepatic function or during acute illness [see Warnings and Precautions ( 5.2 , 5.3 ) and Use in Specific Populations ( 8.6 , 8.7 )] .
+- [Warnings and Precautions] Monitor blood glucose and increase monitoring frequency with changes to insulin dosage, use of glucose lowering medications, meal pattern, physical activity; in patients with renal or hepatic impairment; and in patients with hypoglycemia unawareness.
+- [Warnings and Precautions] Patients with renal or hepatic impairment may be at higher risk of hypoglycemia [see Use in Specific Populations ( 8.6 , 8.7 )] .
+- [Clinical Pharmacology] Insulins lower blood glucose by stimulating peripheral glucose uptake by skeletal muscle and fat, and by inhibiting hepatic glucose production.
+- [Clinical Pharmacology] Renal Impairment - Type 2 diabetic patients with varying degree of renal impairment showed no difference in pharmacokinetics of regular insulin and Insulin Lispro.
+- [Clinical Pharmacology] However, the sensitivity of the patients to insulin did change, with an increased response to insulin as the renal function declined.
+- [Clinical Pharmacology] Some studies with human insulin have shown increased circulating levels of insulin in patients with renal impairment [see Use in Specific Populations ( 8.6 )].
+Source: FDA label for INSULIN LISPRO (SPL set_id 2be14cbb-197a-4da8-82c8-2443594e7f6f, effective 20260918).
+
+== Lamotrigine (CNS) ==
+- [Use in Specific Populations] (8.1) - Hepatic impairment: Dosage adjustments required in patients with moderate and severe liver impairment.
+- [Use in Specific Populations] (2.1 , 8.6) - Renal impairment: Reduced maintenance doses may be effective for patients with significant renal impairment.
+- [Use in Specific Populations] In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function and of concomitant disease or other drug therapy. 8.6 Hepatic Impairment Experience in patients with hepatic impairment is limited.
+- [Use in Specific Populations] Based on a clinical pharmacology study in 24 subjects with mild, moderate, and severe liver impairment [see Clinical Pharmacology (12.3) ], the following general recommendations can be made.
+- [Use in Specific Populations] No dosage adjustment is needed in patients with mild liver impairment.
+- [Use in Specific Populations] Initial, escalation, and maintenance doses should generally be reduced by approximately 25% in patients with moderate and severe liver impairment without ascites and 50% in patients with severe liver impairment with ascites.
+- [Use in Specific Populations] Escalation and maintenance doses may be adjusted according to clinical response [see Dosage and Administration (2.1) ]. 8.7 Renal Impairment Lamotrigine is metabolized mainly by glucuronic acid conjugation, with the majority of the metabolites being recovered in the urine.
+- [Use in Specific Populations] In a small study comparing a single dose of lamotrigine in subjects with varying degrees of renal impairment with healthy volunteers, the plasma half-life of lamotrigine was approximately twice as long in the subjects with chronic renal failure [see Clinical Pharmacology (12.3) ].
+Source: FDA label for LAMOTRIGINE (SPL set_id 20e156df-a2b6-4710-b526-0419cd17dd33, effective 20260904).
+
+== Levetiracetam (CNS) ==
+- [Use in Specific Populations] Levetiracetam is known to be substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function [see Clinical Pharmacology (12.3) ] . 8.6 Renal Impairment Clearance of levetiracetam is decreased in patients with renal impairment and is correlated with creatinine clearance [see Clinical Pharmacology (12.3) ] .
+- [Use in Specific Populations] Dose adjustment is recommended for patients with impaired renal function and supplemental doses should be given to patients after dialysis [see Dosage and Administration (2.5) ] .
+- [Dosage and Administration] The levetiracetam dosing regimen depends on the indication, age group, dosage form (tablets or oral solution), and renal function.
+- [Dosage and Administration] Only whole tablets should be administered. 2.5 Dosage Adjustments in Adult Patients with Renal Impairment Levetiracetam dosing must be individualized according to the patient's renal function status.
+- [Dosage and Administration] In order to calculate the dose recommended for patients with renal impairment, creatinine clearance adjusted for body surface area must be calculated.
+- [Dosage and Administration] To do this an estimate of the patient's creatinine clearance (CLcr) in mL/min must first be calculated using the following formula: Then CLcr is adjusted for body surface area (BSA) as follows: Table 1: Dosing Adjustment Regimen for Adult Patients with Renal Impairment Group Creatinine Clearance (mL/min/1.73m 2 ) Dosage (mg) Frequency Normal > 80 500 to 1,500 Every 12 hours Mild 50 - 80 500 to 1,000 Every 12 hours Moderate 30 - 50 250 to 750 Every 12 hours Severe < 30 250 to 500 Every 12 hours ESRD patients using dialysis --- 500 to 1,000 Following dialysis, a 250 to 500 mg supplemental dose is recommended.
+- [Dosage and Administration] Every 24 hours Creatinine Clearance Calculation Creatinine Clearance BSA Calculation 2.6 Discontinuation of Levetiracetam Avoid abrupt withdrawal from levetiracetam in order to reduce the risk of increased seizure frequency and status epilepticus [see Warnings and Precautions (5.8) ] .
+Source: FDA label for LEVETIRACETAM (SPL set_id 100d7618-b8e6-43f5-a4e2-6fd728de9d3f, effective 20260911).
+
+== Levofloxacin (Antibiotic) ==
+- [Use in Specific Populations] The pharmacokinetic properties of levofloxacin in younger adults and elderly adults do not differ significantly when creatinine clearance is taken into consideration.
+- [Use in Specific Populations] However, since the drug is known to be substantially excreted by the kidney, the risk of toxic reactions to this drug may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function [see Clinical Pharmacology ( 12.3)]. 8.6 Renal Impairment Clearance of levofloxacin is substantially reduced and plasma elimination half-life is substantially prolonged in patients with renal impairment (creatinine clearance < 50 mL/min), requiring dosage adjustment in such patients to avoid accumulation.
+- [Use in Specific Populations] Neither hemodialysis nor continuous ambulatory peritoneal dialysis (CAPD) is effective in removal of levofloxacin from the body, indicating that supplemental doses of levofloxacin are not required following hemodialysis or CAPD [see Dosage and Administration ( 2.3 )]. 8.7 Hepatic Impairment Pharmacokinetic studies in patients with hepatic impairment have not been conducted.
+- [Use in Specific Populations] Due to the limited extent of levofloxacin metabolism, the pharmacokinetics of levofloxacin are not expected to be affected by hepatic impairment.
+- [Dosage and Administration] These recommendations apply to patients with creatinine clearance >= 50 mL/minute.
+- [Dosage and Administration] For patients with creatinine clearance less than 50 mL/min, adjustments to the dosing regimen are required [see Dosage and Administration ( 2.3 )].
+- [Dosage and Administration] Begin levofloxacin tablets as soon as possible after suspected or confirmed exposure to Yersinia pestis. 2.3 Dosage Adjustment in Adults with Renal Impairment Administer levofloxacin tablets with caution in patients with renal impairment.
+Source: FDA label for LEVOFLOXACIN (SPL set_id 46a3c619-b2a3-3f28-e063-6394a90a2309, effective 20261029).
+
+== Levothyroxine (Endocrine) ==
+- [Clinical Pharmacology] The liver is the major site of degradation for both T4 and T3, with T4 deiodination also occurring at a number of additional sites, including the kidney and other tissues.
+Source: FDA label for LEVOTHYROXINE SODIUM (SPL set_id 0db62c57-d020-4ddb-b24a-ecb349ce3850, effective 20261112).
+
+== Lisinopril (Cardiovascular) ==
+- [Use in Specific Populations] Use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces fetal renal function and increases fetal and neonatal morbidity and death.
+- [Use in Specific Populations] Fetal/Neonatal Adverse Reactions Oligohydramnios in pregnant women who use drugs affecting the renin-angiotensin system in the second and third trimesters of pregnancy can result in the following: reduced fetal renal function leading to anuria and renal failure, fetal lung hypoplasia and skeletal deformations, including skull hypoplasia, hypotension, and death.
+- [Use in Specific Populations] If oliguria or hypotension occur in neonates with a history of in utero exposure to lisinopril, support blood pressure and renal perfusion.
+- [Use in Specific Populations] Exchange transfusions or dialysis may be required as a means of reversing hypotension and substituting for disordered renal function. 8.2 Lactation Risk Summary No data are available regarding the presence of lisinopril in human milk or the effects of lisinopril on the breast fed infant or on milk production.
+- [Use in Specific Populations] Neonates with a history of in utero exposure to lisinopril If oliguria or hypotension occurs, direct attention toward support of blood pressure and renal perfusion.
+- [Use in Specific Populations] Exchange transfusions or dialysis may be required as a means of reversing hypotension and/or substituting for disordered renal function. 8.5 Geriatric Use No dosage adjustment with lisinopril is necessary in elderly patients.
+- [Use in Specific Populations] In this study, 4.8 % of patients aged 75 years and older discontinued lisinopril treatment because of renal dysfunction vs. 1.3% of patients younger than 75 years.
+- [Use in Specific Populations] No other differences in safety or effectiveness were observed between elderly and younger patients, but greater sensitivity of some older individuals cannot be ruled out. 8.6 Race ACE inhibitors, including lisinopril, have an effect on blood pressure that is less in black patients than in non blacks. 8.7 Renal Impairment Dose adjustment of lisinopril is required in patients undergoing hemodialysis or whose creatinine clearance is <= 30 mL/min.
+Source: FDA label for LISINOPRIL (SPL set_id 03a497fe-fb09-4b2c-8ee0-2019600192b8, effective 20261111).
+
+== Losartan (Cardiovascular) ==
+- [Use in Specific Populations] (2.1 , 8.4) - Hepatic Impairment: Recommended starting dose 25 mg once daily.
+- [Use in Specific Populations] Use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces fetal renal function and increases fetal and neonatal morbidity and death.
+- [Use in Specific Populations] Fetal/Neonatal Adverse Reactions Oligohydramnios in pregnant women who use drugs affecting the renin-angiotensin system in the second and third trimesters of pregnancy can result in the following: reduced fetal renal function leading to anuria and renal failure, fetal lung hypoplasia, skeletal deformations, including skull hypoplasia, hypotension, and death.
+- [Use in Specific Populations] In neonates with a history of in utero exposure to losartan potassium, if oliguria or hypotension occurs, support blood pressure and renal perfusion.
+- [Use in Specific Populations] Exchange transfusions or dialysis may be required as a means of reversing hypotension and replacing renal function.
+- [Use in Specific Populations] Losartan potassium has been shown to produce adverse effects in rat fetuses and neonates, including decreased body weight, delayed physical and behavioral development, mortality and renal toxicity.
+- [Use in Specific Populations] In a controlled clinical study for renal protection in type 2 diabetic patients with proteinuria, 248 patients (33%) were 65 years and over.
+- [Use in Specific Populations] However, the LIFE study provides no evidence that the benefits of losartan potassium on reducing the risk of cardiovascular events in hypertensive patients with left ventricular hypertrophy apply to Black patients [see Clinical Studies (14.2) ]. 8.7 Renal Impairment Patients with renal insufficiency have elevated plasma concentrations of losartan and its active metabolite compared to subjects with normal renal function.
+Source: FDA label for LOSARTAN POTASSIUM (SPL set_id 021cd76a-b093-4704-8410-5e7d01e20a54, effective 20260827).
+
+== Meloxicam (Analgesic/NSAID) ==
+- [Use in Specific Populations] Consider withdrawal of Meloxicam in women who have difficulties conceiving ( 8.3 ) 8.1 Pregnancy Risk Summary Use of NSAIDs, including Meloxicam, can cause premature closure of the fetal ductus arteriosus and fetal renal dysfunction leading to oligohydramnios and, in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment Use of NSAIDs at about 20 weeks gestation or later in pregnancy has been associated with cases of fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Prostaglandins also have been shown to have an important role in fetal kidney development.
+- [Use in Specific Populations] In published animal studies, prostaglandin synthesis inhibitors have been reported to impair kidney development when administered at clinically relevant doses.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: If an NSAID is necessary at about 20 weeks gestation or later in pregnancy, limit the use to the lowest effective dose and shortest duration possible.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: Published studies and postmarketing reports describe maternal NSAID use at about 20 weeks gestation or later in pregnancy associated with fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+- [Use in Specific Populations] There have been a limited number of case reports of maternal NSAID use and neonatal renal dysfunction without oligohydramnios, some of which were irreversible.
+- [Use in Specific Populations] Some cases of neonatal renal dysfunction required treatment with invasive procedures, such as exchange transfusion or dialysis.
+Source: FDA label for MELOXICAM (SPL set_id 14e7472a-24fe-4ae1-abc7-c2972ce8cd74, effective 20261111).
+
+== Metformin (Antidiabetic) ==
+- [Use in Specific Populations] ( 8.3 ) Geriatric Use: Assess renal function more frequently.
+- [Use in Specific Populations] ( 8.5 ) Hepatic Impairment: Avoid use in patients with hepatic impairment.
+- [Use in Specific Populations] In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy and the higher risk of lactic acidosis.
+- [Use in Specific Populations] Assess renal function more frequently in elderly patients [see Warnings and Precautions (5.1) ] . 8.6 Renal Impairment Metformin is substantially excreted by the kidney, and the risk of metformin accumulation and lactic acidosis increases with the degree of renal impairment.
+- [Use in Specific Populations] Metformin hydrochloride is contraindicated in severe renal impairment, patients with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m 2 [see Dosage and Administration (2.3) , Contraindications (4) , Warnings and Precautions (5.1) , and Clinical Pharmacology (12.3) ] . 8.7 Hepatic Impairment Use of metformin in patients with hepatic impairment has been associated with some cases of lactic acidosis.
+- [Use in Specific Populations] Metformin hydrochloride is not recommended in patients with hepatic impairment [see Warnings and Precautions (5.1) ] .
+- [Dosage and Administration] ( 2.2 ) Renal Impairment: Prior to initiation, assess renal function with estimated glomerular filtration rate (eGFR).
+- [Dosage and Administration] ( 2.3 ) Do not use in patients with eGFR below 30 mL/minute/1.73 m 2 ( 2.3 ) Initiation is not recommended in patients with eGFR between 30 to 45 mL/minute/1.73 m 2 ( 2.3 ) Assess risk/benefit of continuing if eGFR falls below 45 mL/minute/1.73 m 2 ( 2.3 ) Discontinue if eGFR falls below 30 mL/minute/1.73 m 2 ( 2.3 ) Discontinuation for Iodinated Contrast Imaging Procedures: Metformin hydrochloride tablets may need to be discontinued at time of, or prior to, iodinated contrast imaging procedures.
+Source: FDA label for METFORMIN HYDROCHLORIDE (SPL set_id 0230a3c3-34cf-478b-88c3-4d96e5300018, effective 20261109).
+
+== Methimazole (Endocrine) ==
+- [Warnings] Liver Toxicity Although there have been reports of hepatotoxicity (including acute liver failure) associated with methimazole, the risk of hepatotoxicity appears to be less with methimazole than with propylthiouracil, especially in the pediatric population.
+- [Warnings] Symptoms suggestive of hepatic dysfunction (anorexia, pruritis, right upper quadrant pain, etc.) should prompt evaluation of liver function (bilirubin, alkaline phosphatase) and hepatocellular integrity (ALT, AST).
+- [Warnings] Drug treatment should be discontinued promptly in the event of clinically significant evidence of liver abnormality including hepatic transaminase values exceeding 3 times the upper limit of normal.
+- [Warnings] These cases of vasculitis include: leukocytoclastic cutaneous vasculitis, acute kidney injury and glomerulonephritis, alveolar/pulmonary hemorrhage, CNS vasculitis, and neuropathy.
+- [Precautions] Pediatric Use Because of postmarketing reports of severe liver injury in pediatric patient treated with propylthiouracil, methimazole is the preferred choice when an antithyroid drug is required for a pediatric patient (see DOSAGE AND ADMINISTRATION ).
+- [Clinical Pharmacology] Methimazole is readily absorbed in the gastrointestinal tract, metabolized in the liver, and excreted in the urine.
+Source: FDA label for METHIMAZOLE (SPL set_id 2c6a9c70-4ed6-4f05-bc3d-e8e7aca57c2b, effective 20260902).
+
+== Metoprolol (Cardiovascular) ==
+- [Use in Specific Populations] Hepatic Impairment: Consider initiating metoprolol therapy at low doses and gradually increase dosage to optimize therapy, while monitoring closely for adverse events.
+- [Use in Specific Populations] In general, use a low initial starting dose in elderly patients given their greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy. 8.6 Hepatic Impairment No studies have been performed with metoprolol in patients with hepatic impairment.
+- [Use in Specific Populations] Because metoprolol is metabolized by the liver, metoprolol blood levels are likely to increase substantially with poor hepatic function.
+- [Use in Specific Populations] Therefore, initiate therapy at doses lower than those recommended for a given indication; and increase doses gradually in patients with impaired hepatic function. 8.7 Renal Impairment The systemic availability and half-life of metoprolol in patients with renal failure do not differ to a clinically significant degree from those in normal subjects.
+- [Use in Specific Populations] No reduction in dosage is needed in patients with chronic renal failure [see Clinical Pharmacology (12.3) ].
+- [Clinical Pharmacology] Elimination: Elimination of metoprolol is mainly by biotransformation in the liver.
+- [Clinical Pharmacology] The renal clearance of the stereo-isomers does not exhibit stereo-selectivity in renal excretion.
+- [Clinical Pharmacology] Specific populations Geriatric patients: The geriatric population may show slightly higher plasma concentrations of metoprolol as a combined result of a decreased metabolism of the drug in elderly population and a decreased hepatic blood flow.
+Source: FDA label for METOPROLOL TARTRATE (SPL set_id 00de1f16-f979-4dbf-aa60-246ffac8d410, effective 20261113).
+
+== Montelukast (Respiratory) ==
+- [Use in Specific Populations] No dosage adjustment in the elderly is required. 8.6 Hepatic Impairment No dosage adjustment is recommended in patients with mild-to-moderate hepatic insufficiency [see Clinical Pharmacology (12.3) ] . 8.7 Renal Impairment No dosage adjustment is recommended in patients with renal insufficiency [see Clinical Pharmacology (12.3) ]. image of figure 1
+- [Clinical Pharmacology] In vitro studies using human liver microsomes indicate that CYP3A4, 2C8, and 2C9 are involved in the metabolism of montelukast.
+- [Clinical Pharmacology] Specific Populations Patients with Hepatic Impairment Patients with mild-to-moderate hepatic insufficiency and clinical evidence of cirrhosis had evidence of decreased metabolism of montelukast resulting in 41% (90% CI=7%, 85%) higher mean montelukast AUC following a single 10-mg dose.
+- [Clinical Pharmacology] No dosage adjustment is required in patients with mild-to-moderate hepatic insufficiency.
+- [Clinical Pharmacology] The pharmacokinetics of SINGULAIR in patients with more severe hepatic impairment or with hepatitis have not been evaluated.
+- [Clinical Pharmacology] Patients with Renal Impairment Since montelukast and its metabolites are not excreted in the urine, the pharmacokinetics of montelukast were not evaluated in patients with renal insufficiency.
+- [Clinical Pharmacology] Cytochrome P450 (CYP) Enzyme Inducers Phenobarbital, which induces hepatic metabolism, decreased the area under the plasma concentration curve (AUC) of montelukast approximately 40% following a single 10-mg dose of montelukast.
+- [Clinical Pharmacology] Based on further in vitro results in human liver microsomes, therapeutic plasma concentrations of montelukast do not inhibit CYP 3A4, 2C9, 1A2, 2A6, 2C19, or 2D6.
+Source: FDA label for MONTELUKAST SODIUM (SPL set_id 482dcc92-b47f-4ea6-854a-f5ac2aea7842, effective 20261019).
+
+== Naproxen (Analgesic/NSAID) ==
+- [Use in Specific Populations] (8.3) Renal Impairment: Naproxen-containing products are not recommended for use in patients with moderate to severe and severe renal impairment (creatinine clearance <30 mL/min).
+- [Use in Specific Populations] (8.7) 8.1 Pregnancy Risk Summary Use of NSAIDs, including naproxen sodium, can cause premature closure of the fetal ductus arteriosus and fetal renal dysfunction leading to oligohydramnios and, in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment Use of NSAIDs at about 20 weeks gestation or later in pregnancy has been associated with cases of fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+- [Use in Specific Populations] Prostaglandins also have been shown to have an important role in fetal kidney development.
+- [Use in Specific Populations] In published animal studies, prostaglandin synthesis inhibitors have been reported to impair kidney development when administered at clinically relevant doses.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: If an NSAID is necessary at about 20 weeks gestation or later in pregnancy, limit the use to the lowest effective dose and shortest duration possible.
+- [Use in Specific Populations] Naproxen treatment given in late pregnancy to delay parturition has been associated with persistent pulmonary hypertension, renal dysfunction, and abnormal prostaglandin E levels in preterm infants.
+- [Use in Specific Populations] Oligohydramnios/Neonatal Renal Impairment: Published studies and postmarketing reports describe maternal NSAID use at about 20 weeks gestation or later in pregnancy associated with fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment.
+Source: FDA label for NAPROXEN SODIUM (SPL set_id 181c2d5b-2c61-bf20-e063-6294a90a3f7f, effective 20261103).
+
+== Nitrofurantoin (Antibiotic) ==
+- [Contraindications] Anuria, oliguria, or significant impairment of renal function (creatinine clearance under 60 mL per minute or clinically significant elevated serum creatinine) are contraindications.
+- [Contraindications] Nitrofurantoin Capsules, USP (monohydrate/macrocrystals) is contraindicated in patients with a previous history of cholestatic jaundice/hepatic dysfunction associated with nitrofurantoin.
+- [Warnings] Hepatotoxicity: Hepatic reactions, including hepatitis, cholestatic jaundice, chronic active hepatitis, and hepatic necrosis, occur rarely.
+- [Warnings] The onset of chronic active hepatitis may be insidious, and patients should be monitored periodically for changes in biochemical tests that would indicate liver injury.
+- [Warnings] Conditions such as renal impairment (creatinine clearance under 60 mL per minute or clinically significant elevated serum creatinine), anemia, diabetes mellitus, electrolyte imbalance, vitamin B deficiency, and debilitating disease may enhance the occurrence of peripheral neuropathy.
+- [Warnings] Patients receiving long-term therapy should be monitored periodically for changes in renal function.
+- [Precautions] Uricosuric drugs, such as probenecid and sulfinpyrazone, can inhibit renal tubular secretion of nitrofurantoin.
+- [Precautions] In male F344/N rats, there were increased incidences of uncommon kidney tubular cell neoplasms, osteosarcomas of the bone, and neoplasms of the subcutaneous tissue.
+Source: FDA label for NITROFURANTOIN (SPL set_id 09944470-807d-ad37-e063-6394a90a7bfe, effective 20260623).
+
+== Omeprazole (GI) ==
+- [Use in Specific Populations] However, no dosage adjustment is necessary in the elderly [see Clinical Pharmacology (12.3) ]. 8.6 Hepatic Impairment In patients with hepatic impairment (Child-Pugh Class A, B, or C) exposure to omeprazole substantially increased compared to healthy subjects.
+- [Use in Specific Populations] Dosage reduction of omeprazole to 10 mg once daily is recommended for patients with hepatic impairment for maintenance of healing of EE [see Dosage and Administration (2.1) , Clinical Pharmacology (12.3) ]. 8.7 Asian Population In studies of healthy subjects, Asians had approximately a four-fold higher exposure than Caucasians.
+- [Dosage and Administration] Reduce the dosage to 10 mg once daily for patients with hepatic impairment (Child-Pugh Class A, B, or C) and Asian patients (8.6 , 8.7) 2.1 Recommended Adult Dosage Regimen by Indication Table 1 shows the recommended dosage of omeprazole delayed-release capsules in adult patients by indication.
+- [Warnings and Precautions] Patients may present with varying signs and symptoms from symptomatic hypersensitivity reactions, to non-specific symptoms of decreased renal function (e.g., malaise, nausea, anorexia).
+- [Warnings and Precautions] In reported case series, some patients were diagnosed on biopsy and in the absence of extra-renal manifestations (e.g., fever, rash or arthralgia).
+- [Clinical Pharmacology] Renal Impairment In patients with chronic renal impairment (creatinine clearance between 10 and 62 mL/min/1.73 m 2 ), the disposition of omeprazole was very similar to that in healthy subjects, although there was a slight increase in bioavailability.
+- [Clinical Pharmacology] Because urinary excretion is a primary route of excretion of omeprazole metabolites, their elimination slowed in proportion to the decreased creatinine clearance.
+- [Clinical Pharmacology] Hepatic Impairment In patients with chronic hepatic disease classified as Child-Pugh Class A (n=3), B (n=4) and C (n=1), the bioavailability increased to approximately 100% compared to healthy subjects, reflecting decreased first-pass effect, and the plasma half-life of the drug increased to nearly 3 hours compared with the half-life in healthy subjects of 0.5 to 1 hour.
+Source: FDA label for OMEPRAZOLE (SPL set_id 205652e1-7fbc-4b6a-bbd6-2fd346d812df, effective 20261117).
+
+== Ondansetron (GI) ==
+- [Use in Specific Populations] No dosage adjustment is needed in elderly patients. 8.6 Hepatic Impairment No dosage adjustment is needed in patients with mild or moderate hepatic impairment.
+- [Use in Specific Populations] In patients with severe hepatic impairment, clearance is reduced and the apparent volume of distribution is increased, resulting in a significant increase in the half-life of ondansetron.
+- [Use in Specific Populations] Therefore, do not exceed a total daily dose of 8 mg in patients with severe hepatic impairment (Child-Pugh score of 10 or greater) [see Dosage and Administration (2.2) , Clinical Pharmacology (12.3) ] . 8.7 Renal Impairment No dosage adjustment is recommended for patients with any degree of renal impairment (mild, moderate, or severe).
+- [Dosage and Administration] (2) Patients with severe hepatic impairment: do not exceed a total daily dose of 8 mg.
+- [Dosage and Administration] Then administer 4 mg three times a day for 1 to 2 days after completion of chemotherapy. 2.2 Dosage in Hepatic Impairment In patients with severe hepatic impairment (Child-Pugh score of 10 or greater), do not exceed a total daily dose of 8 mg [see Use in Specific Populations (8.6) , Clinical Pharmacology (12.3) ] .
+- [Clinical Pharmacology] In vitro metabolism studies have shown that ondansetron is a substrate for human hepatic cytochrome P-450 enzymes, including CYP1A2, CYP2D6, and CYP3A4.
+- [Clinical Pharmacology] However, the mean plasma clearance of ondansetron was reduced by about 50% in patients with severe renal impairment (creatinine clearance less than 30 mL/min).
+- [Clinical Pharmacology] Hepatic Impairment: In patients with mild-to-moderate hepatic impairment, clearance is reduced 2-fold and mean half-life is increased to 11.6 hours compared with 5.7 hours in healthy subjects.
+Source: FDA label for ONDANSETRON HYDROCHLORIDE (SPL set_id 0b675b09-fe40-435c-b91a-c61cdf767fbf, effective 20261112).
+
+== Pantoprazole (GI) ==
+- [Warnings and Precautions] ( 5.7 ) - Hepatic Effects : Elevations of transaminases observed.
+- [Warnings and Precautions] Patients may present with varying signs and symptoms from symptomatic hypersensitivity reactions to non-specific symptoms of decreased renal function (e.g., malaise, nausea, anorexia).
+- [Warnings and Precautions] In reported case series, some patients were diagnosed on biopsy and in the absence of extra-renal manifestations (e.g., fever, rash or arthralgia).
+- [Warnings and Precautions] ANA) may be positive and elevated serological test results may take longer to resolve than clinical manifestations. 5.8 Hepatic Effects Mild, transient transaminase elevations have been observed in clinical studies.
+- [Clinical Pharmacology] In CYP2C19 extensive metabolizers [see Clinical Pharmacology (12.5) ] with normal liver function receiving a 40 mg intravenous dose of pantoprazole by constant rate over 15 minutes, the peak concentration (C max ) is 5.52 +/- 1.42 mcg/mL and the total area under the plasma concentration versus time curve (AUC) is 5.4 +/- 1.5 mcg-hr/mL.
+- [Clinical Pharmacology] Elimination Metabolism Pantoprazole is extensively metabolized in the liver through the cytochrome P450 (CYP) system.
+- [Clinical Pharmacology] There was no renal excretion of unchanged pantoprazole.
+- [Clinical Pharmacology] Patients with Renal Impairment In patients with severe renal impairment, pharmacokinetic parameters for pantoprazole were similar to those of healthy subjects.
+Source: FDA label for PANTOPRAZOLE SODIUM (SPL set_id 362229c5-7b28-4563-aa62-d97d06005480, effective 20261023).
+
+== Pioglitazone (Antidiabetic) ==
+- [Dosage and Administration] (2.1) Obtain liver tests before starting pioglitazone tablets.
+- [Dosage and Administration] Monitoring liver tests while on pioglitazone tablets are not recommended in patients without liver disease.
+- [Dosage and Administration] Liver tests (serum alanine and aspartate aminotransferases, alkaline phosphatase, and total bilirubin) should be obtained prior to initiating pioglitazone tablets.
+- [Dosage and Administration] Routine periodic monitoring of liver tests during treatment with pioglitazone tablets are not recommended in patients without liver disease.
+- [Dosage and Administration] Patients who have liver test abnormalities prior to initiation of pioglitazone tablets or who are found to have abnormal liver tests while taking pioglitazone tablets should be managed as described under Warnings and Precautions [see Warnings and Precautions (5.3) and Clinical Pharmacology (12.3) ] . 2.2 Concomitant Use with an Insulin Secretagogue or Insulin If hypoglycemia occurs in a patient co-administered pioglitazone tablets and an insulin secretagogue (e.g., sulfonylurea), the dose of the insulin secretagogue should be reduced.
+- [Warnings and Precautions] (5.2) Hepatic effects: Postmarketing reports of hepatic failure, sometimes fatal.
+- [Warnings and Precautions] If liver injury is detected, promptly interrupt pioglitazone and assess patient for probable cause, then treat cause if possible, to resolution or stabilization.
+- [Warnings and Precautions] Do not restart pioglitazone if liver injury is confirmed and no alternate etiology can be found.
+Source: FDA label for PIOGLITAZONE HYDROCHLORIDE (SPL set_id 04577c39-a9c0-4c66-a775-4c79e2c3dea5, effective 20260915).
+
+== Prednisone (Endocrine) ==
+- [Warnings] Cardio-Renal Average and large doses of hydrocortisone or cortisone can cause elevation of blood pressure, salt and water retention, and increased excretion of potassium.
+- [Precautions] Cardio-Renal As sodium retention with resultant edema and potassium loss may occur in patients receiving corticosteroids, these agents should be used with caution in patients with congestive heart failure, hypertension, or renal insufficiency.
+- [Precautions] There is an enhanced effect due to decreased metabolism of corticosteroids in patients with cirrhosis.
+- [Precautions] Antibiotics Macrolide antibiotics have been reported to cause a significant decrease in corticosteroid clearance (see PRECAUTIONS: Drug Interactions: Hepatic Enzyme Inducers, Inhibitors and Substrates ).
+- [Precautions] Estrogens, Including Oral Contraceptives Estrogens may decrease the hepatic metabolism of certain corticosteroids, thereby increasing their effect.
+- [Precautions] Hepatic Enzyme Inducers, Inhibitors and Substrates Drugs which induce cytochrome P450 3A4 (CYP 3A4) enzyme activity (e.g., barbiturates, phenytoin, carbamazepine, rifampin ) may enhance the metabolism of corticosteroids and require that the dosage of the corticosteroid be increased.
+- [Precautions] Phenytoin has been demonstrated to increase the hepatic metabolism of corticosteroids, resulting in a decreased therapeutic effect of the corticosteroid.
+- [Precautions] Quetiapine Increased doses of quetiapine may be required to maintain control of symptoms of schizophrenia in patients receiving a glucocorticoid, a hepatic enzyme inducer.
+Source: FDA label for PREDNISONE (SPL set_id 0b2c2085-c4da-4441-ae5e-eefe26fd199e, effective 20261105).
+
+== Quetiapine (CNS) ==
+- [Use in Specific Populations] The mean plasma clearance of quetiapine was reduced by 30% to 50% in elderly patients when compared to younger patients [see Clinical Pharmacology (12.3) and Dosage and Administration (2.3) ] . 8.6 Renal Impairment Clinical experience with quetiapine in patients with renal impairment is limited [see Clinical Pharmacology (12.3) ] . 8.7 Hepatic Impairment Since quetiapine is extensively metabolized by the liver, higher plasma levels are expected in patients with hepatic impairment.
+- [Dosage and Administration] Elderly patients should be started on quetiapine tablets 50 mg/day and the dose can be increased in increments of 50 mg/day depending on the clinical response and tolerability of the individual patient . 2.4 Dose Modifications in Hepatically Impaired Patients Patients with hepatic impairment should be started on 25 mg/day.
+- [Warnings and Precautions] Additional signs may include elevated creatinine phosphokinase, myoglobinuria (rhabdomyolysis) and acute renal failure.
+- [Clinical Pharmacology] Elimination of quetiapine is mainly via hepatic metabolism with a mean terminal half-life of about 6 hours within the proposed clinical dose range.
+- [Clinical Pharmacology] Quetiapine is extensively metabolized by the liver.
+- [Clinical Pharmacology] In vitro studies using human liver microsomes revealed that the cytochrome P450 3A4 isoenzyme is involved in the metabolism of quetiapine to its major, but inactive, sulfoxide metabolite and in the metabolism of its active metabolite N-desalkyl quetiapine.
+- [Clinical Pharmacology] Renal Insufficiency Patients with severe renal impairment (Clcr=10 to 30 mL/min/1.73 m 2 , n=8) had a 25% lower mean oral clearance than normal subjects (Clcr > 80 mL/min/1.73 m 2 , n=8), but plasma quetiapine concentrations in the subjects with renal insufficiency were within the range of concentrations seen in normal subjects receiving the same dose.
+- [Clinical Pharmacology] Hepatic Insufficiency Hepatically impaired patients (n=8) had a 30% lower mean oral clearance of quetiapine than normal subjects.
+Source: FDA label for QUETIAPINE FUMARATE (SPL set_id 10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d, effective 20261124).
+
+== Rivaroxaban (Anticoagulant/Antiplatelet) ==
+- [Use in Specific Populations] Renal impairment: Avoid or adjust dose ( 8.6 ) Hepatic impairment: Avoid use in Child-Pugh B and C hepatic impairment or hepatic disease associated with coagulopathy ( 8.7 ) 8.1 Pregnancy Risk Summary The limited available data on XARELTO in pregnant women are insufficient to inform a drug-associated risk of adverse developmental outcomes.
+- [Use in Specific Populations] Both thrombotic and bleeding event rates were higher in these older patients [see Clinical Pharmacology (12.3) and Clinical Studies (14) ] . 8.6 Renal Impairment In pharmacokinetic studies, compared to healthy adult subjects with normal creatinine clearance, rivaroxaban exposure increased by approximately 44 to 64% in adult subjects with renal impairment.
+- [Use in Specific Populations] Nonvalvular Atrial Fibrillation Patients with Chronic Kidney Disease not on Dialysis In the ROCKET AF trial, patients with CrCl 30 to 50 mL/min were administered XARELTO 15 mg once daily resulting in serum concentrations of rivaroxaban and clinical outcomes similar to those in patients with better renal function administered XARELTO 20 mg once daily.
+- [Use in Specific Populations] Patients with CrCl <30 mL/min were not studied, but administration of XARELTO 15 mg once daily is expected to result in serum concentrations of rivaroxaban similar to those in patients with moderate renal impairment [see Clinical Pharmacology (12.3) ] .
+- [Use in Specific Populations] Patients with End-Stage Renal Disease on Dialysis Clinical efficacy and safety studies with XARELTO did not enroll patients with end-stage renal disease (ESRD) on dialysis.
+- [Use in Specific Populations] In patients with ESRD maintained on intermittent hemodialysis, administration of XARELTO 15 mg once daily will result in concentrations of rivaroxaban and pharmacodynamic activity similar to those observed in the ROCKET AF study [see Clinical Pharmacology (12.2 , 12.3) ] .
+- [Use in Specific Populations] It is not known whether these concentrations will lead to similar stroke reduction and bleeding risk in patients with ESRD on dialysis as was seen in ROCKET AF.
+- [Use in Specific Populations] Treatment of DVT and/or PE and Reduction in the Risk of Recurrence of DVT and/or PE In the EINSTEIN trials, patients with CrCl values <30 mL/min at screening were excluded from the studies, but administration of XARELTO is expected to result in serum concentrations of rivaroxaban similar to those in patients with moderate renal impairment (CrCl 30 to <50 mL/min) [see Clinical Pharmacology (12.3) ].
+Source: FDA label for RIVAROXABAN (SPL set_id 10db92f9-2300-4a80-836b-673e1ae91610, effective 20260910).
+
+== Rosuvastatin (Cardiovascular) ==
+- [Use in Specific Populations] Dose selection for an elderly patient should be cautious, recognizing the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy and the higher risk of myopathy.
+- [Use in Specific Populations] Monitor geriatric patients receiving rosuvastatin for the increased risk of myopathy [see Warnings and Precautions ( 5.1 )] . 8.6 Renal Impairment Rosuvastatin exposure is not influenced by mild to moderate renal impairment (CL cr >=30 mL/min/1.73 m 2 ).
+- [Use in Specific Populations] Exposure to rosuvastatin is increased to a clinically significant extent in patients with severe renal impairment (CL cr <30 mL/min/1.73 m 2 ) who are not receiving hemodialysis [see Clinical Pharmacology ( 12.3 )] .
+- [Use in Specific Populations] Renal impairment is a risk factor for myopathy and rhabdomyolysis.
+- [Use in Specific Populations] Monitor all patients with renal impairment for development of myopathy.
+- [Use in Specific Populations] In patients with severe renal impairment not on hemodialysis, the recommended starting dosage is 5 mg daily and should not exceed 10 mg daily [see Dosage and Administration ( 2.5 ) and Warnings and Precautions ( 5.1 )] . 8.7 Hepatic Impairment Rosuvastatin is contraindicated in patients with acute liver failure or decompensated cirrhosis.
+- [Use in Specific Populations] Chronic alcohol liver disease is known to increase rosuvastatin exposure.
+- [Use in Specific Populations] Patients who consume substantial quantities of alcohol and/or have a history of liver disease may be at increased risk for hepatic injury [see Contraindications ( 4 ) , Warning and Precautions ( 5.3 ) and Clinical Pharmacology ( 12.3 )] . 8.8 Asian Patients Pharmacokinetic studies have demonstrated an approximate 2fold increase in median exposure to rosuvastatin in Asian subjects when compared with White controls.
+Source: FDA label for ROSUVASTATIN CALCIUM (SPL set_id 02797697-300a-43db-92cf-9b78f08626be, effective 20261117).
+
+== Semaglutide (Antidiabetic) ==
+- [Use in Specific Populations] Early pregnancy losses and increased incidences of minor visceral (kidney, liver) and skeletal (sternebra) fetal abnormalities were observed at >=0.0025 mg/kg/day, at clinically relevant exposures.
+- [Use in Specific Populations] No overall differences in safety or efficacy were detected between these patients and younger patients, but greater sensitivity of some older individuals cannot be ruled out. 8.6 Renal Impairment No dose adjustment of OZEMPIC is recommended for patients with renal impairment.
+- [Use in Specific Populations] In subjects with renal impairment including kidney failure, no clinically relevant change in semaglutide pharmacokinetics (PK) was observed [see Clinical Pharmacology ( 12.3 )] . 8.7 Hepatic Impairment No dose adjustment of OZEMPIC is recommended for patients with hepatic impairment.
+- [Use in Specific Populations] In a study in subjects with different degrees of hepatic impairment, no clinically relevant change in semaglutide pharmacokinetics (PK) was observed [see Clinical Pharmacology ( 12.3 )] . 8.6 Renal Impairment No dose adjustment of OZEMPIC is recommended for patients with renal impairment.
+- [Use in Specific Populations] In a study in subjects with different degrees of hepatic impairment, no clinically relevant change in semaglutide pharmacokinetics (PK) was observed [see Clinical Pharmacology ( 12.3 )] .
+- [Dosage and Administration] ( 2.2 ) - To reduce the risk of sustained eGFR decline, end-stage kidney disease and cardiovascular death, increase the dosage to 1 mg once weekly after at least 4 weeks on the 0.5 mg dosage.
+- [Dosage and Administration] Recommended Maintenance Dosage in Patients with Type 2 Diabetes Mellitus and Chronic Kidney Disease Increase the dosage to the maintenance dosage, 1 mg once weekly, after at least 4 weeks on the 0.5 mg dosage.
+- [Warnings and Precautions] ( 5.5 ) - Acute Kidney Injury Due to Volume Depletion: Monitor renal function in patients reporting adverse reactions that could lead to volume depletion.
+Source: FDA label for SEMAGLUTIDE (SPL set_id 42bdd912-2393-44c4-b7e0-47672ca28991, effective 20260730).
+
+== Sertraline (CNS) ==
+- [Use in Specific Populations] In general, dose selection for an elderly patient should be conservative, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.
+- [Use in Specific Populations] SNRIs and SSRIs, including sertraline hydrochloride, have been associated with cases of clinically significant hyponatremia in elderly patients, who may be at greater risk for this adverse reaction [See Warnings and Precautions (5.8) ]. 8.6 Hepatic Impairment The recommended dosage in patients with mild hepatic impairment (Child-Pugh score 5 or 6) is half the recommended dosage due to increased exposure in this patient population.
+- [Use in Specific Populations] The use of sertraline hydrochloride in patients with moderate (Child-Pugh score 7 to 10) or severe hepatic impairment (Child-Pugh score 10 to 15) is not recommended, because sertraline hydrochloride is extensively metabolized, and the effects of sertraline hydrochloride in patients with moderate and severe hepatic impairment have not been studied [See Dosage and Administration (2.4) , Clinical Pharmacology (12.3) ] . 8.7 Renal Impairment No dose adjustment is needed in patients with mild to severe renal impairment.
+- [Use in Specific Populations] Sertraline exposure does not appear to be affected by renal impairment [See Clinical Pharmacology (12.3) ] .
+- [Dosage and Administration] The use of sertraline hydrochloride tablets in patients with moderate (Child Pugh scores 7 to 9) or severe hepatic impairment (Child Pugh scores 10 to 15) is not recommended [See Use in Specific Populations (8.6) , Clinical Pharmacology (12.3) ]. 2.5 Switching Patients to or from a Monoamine Oxidase Inhibitor Antidepressant At least 14 days must elapse between discontinuation of a monoamine oxidase inhibitor (MAOI) antidepressant and initiation of sertraline hydrochloride tablets.
+- [Clinical Pharmacology] Hepatic Impairment In patients with chronic mild liver impairment (N=10: 8 patients with Child-Pugh scores of 5 to 6; and 2 patients with Child-Pugh scores of 7 to 8) who received 50 mg of sertraline hydrochloride per day for 21 days, sertraline clearance was reduced, resulting in approximately 3-fold greater exposure compared to age-matched volunteers with normal hepatic function (N=10).
+- [Clinical Pharmacology] The exposure to desmethylsertraline was approximately 2-fold greater in patients with mild hepatic impairment compared to age-matched volunteers with normal hepatic function.
+- [Clinical Pharmacology] The effects of sertraline hydrochloride in patients with moderate and severe hepatic impairment have not been studied [See Dosage and Administration (2.4) , Use in Specific Populations (8.6) ] .
+Source: FDA label for SERTRALINE HYDROCHLORIDE (SPL set_id 0e5a7b02-3972-47f0-9f49-e958d792beac, effective 20261029).
+
+== Simvastatin (Cardiovascular) ==
+- [Use in Specific Populations] A pharmacokinetic study with simvastatin use showed the mean plasma level of total inhibitors to be approximately 45% higher in geriatric patients between 70-78 years of age compared with patients between 18-30 years of age [see CLINICAL PHARMACOLOGY ( 12.3 )] . 8.6 Renal Impairment Renal impairment is a risk factor for myopathy and rhabdomyolysis.
+- [Use in Specific Populations] Monitor all patients with renal impairment for development of myopathy.
+- [Use in Specific Populations] In patients with severe renal impairment (CLcr 15 - 29 mL/min), the recommended starting dosage is simvastatin 5 mg once daily [see DOSAGE AND ADMINISTRATION ( 2.4 ), WARNINGS AND PRECAUTIONS ( 5.1 )] .
+- [Use in Specific Populations] Use another simvastatin product to initiate dosing in such patients. 8.7 Hepatic Impairment Simvastatin is contraindicated in patients with acute liver failure or decompensated cirrhosis [see CONTRAINDICATIONS ( 4 ), WARNINGS AND PRECAUTIONS ( 5.3 )] . 8.8 Chinese Patients In a clinical study in which patients at high risk of CVD were treated with simvastatin 40 mg/day (median follow-up 3.9 years), the incidence of myopathy was approximately 0.05% for non-Chinese patients (n=7367) compared with 0.24% for Chinese patients (n=5468).
+- [Dosage and Administration] ( 2.3 ) Patients with Severe Renal Impairment : Recommended starting dosage is simvastatin 5 mg once daily.
+- [Dosage and Administration] There are no dosage adjustment recommendations for patients with mild or moderate renal impairment. 2.5 Dosage Modifications Due to Drug Interactions Concomitant use of simvastatin tablets USP with the following drugs requires dosage modification of simvastatin tablets USP [see WARNINGS AND PRECAUTIONS ( 5.1 ) AND DRUG INTERACTIONS ( 7.1 )].
+- [Contraindications] Acute liver failure or decompensated cirrhosis [see WARNINGS AND PRECAUTIONS ( 5.3 )] Hypersensitivity to simvastatin or any excipients in simvastatin tablets USP.
+- [Contraindications] Hypersensitivity reactions, including anaphylaxis, angioedema and Stevens-Johnson syndrome, have been reported [see ADVERSE REACTIONS ( 6.2 )] Concomitant use of strong CYP3A4 inhibitors (select azole anti-fungals, macrolide antibiotics, anti-viral medications, and nefazodone) ( 4 , 7.1 ) Concomitant use of cyclosporine, danazol or gemfibrozil ( 4 , 7.1 ) Acute liver failure or decompensated cirrhosis ( 4 , 5.3 ) Hypersensitivity to simvastatin or any excipient in simvastatin tablets USP ( 4 , 6.2 )
+Source: FDA label for SIMVASTATIN (SPL set_id 0ccb324f-877d-4f32-a769-7cd1637b7fad, effective 20260323).
+
+== Sitagliptin (Antidiabetic) ==
+- [Use in Specific Populations] Because sitagliptin is substantially excreted by the kidney, and because aging can be associated with reduced renal function, renal function should be assessed more frequently in elderly patients [see Dosage and Administration (2.2), Warnings and Precautions (5.3)] . 8.6 Renal Impairment Sitagliptin is excreted by the kidney, and sitagliptin exposure is increased in patients with renal impairment.
+- [Use in Specific Populations] Lower dosages are recommended in patients with eGFR less than 45 mL/min/1.73 m 2 (moderate and severe renal impairment, as well as in ESRD patients requiring dialysis). [See Dosage and Administration (2.2);
+- [Dosage and Administration] (2.1) Dosage adjustment is recommended for patients with eGFR less than 45 mL/min/1.73 m 2 .
+- [Dosage and Administration] (2.2) Dosage Adjustment in Patients with Renal Impairment (2.2) eGFR greater than or equal to 30 mL/min/1.73 m 2 to less than 45 mL/min/1.73 m 2 eGFR less than 30 mL/min/1.73 m 2 (including patients with end stage renal disease [ESRD] on dialysis) 50 mg once daily 25 mg once daily 2.1 Recommended Dosing The recommended dose of sitagliptin tablets is 100 mg once daily.
+- [Dosage and Administration] Sitagliptin tablets can be taken with or without food. 2.2 Recommendations for Use in Renal Impairment Assess renal function prior to initiation of sitagliptin tablets and periodically thereafter.
+- [Dosage and Administration] For patients with an estimated glomerular filtration rate [eGFR] greater than or equal to 45 mL/min/1.73 m 2 to less than 90 mL/min/1.73 m 2 , no dosage adjustment for sitagliptin tablets is required.
+- [Dosage and Administration] For patients with moderate renal impairment (eGFR greater than or equal to 30 mL/min/1.73 m 2 to less than 45 mL/min/1.73 m 2 ), the dose of sitagliptin tablets is 50 mg once daily.
+- [Dosage and Administration] For patients with severe renal impairment (eGFR less than 30 mL/min/1.73 m 2 ) or with end-stage renal disease (ESRD) requiring hemodialysis or peritoneal dialysis, the dose of sitagliptin tablets is 25 mg once daily.
+Source: FDA label for SITAGLIPTIN (SPL set_id 327a798d-fb6b-4045-b9df-24acb130efb8, effective 20261125).
+
+== Spironolactone (Cardiovascular) ==
+- [Dosage and Administration] Edema in Adults (Congestive Heart Failure, Hepatic Cirrhosis or Nephrotic Syndrome) An initial daily dosage of 100 mg of spironolactone tablets administered in either single or divided doses is recommended, but may range from 25 mg to 200 mg daily.
+- [Dosage and Administration] If, after 5 days, an adequate diuretic response to spironolactone tablets has not occurred, a second diuretic that acts more proximally in the renal tubule may be added to the regimen.
+- [Dosage and Administration] Spironolactone tablets may also be given with diuretics that act more proximally in the renal tubule or with other antihypertensive agents.
+- [Contraindications] Spironolactone tablets are contraindicated for patients with anuria, acute renal insufficiency, significant impairment of renal excretory function, hyperkalemia, Addison's disease, and with concomitant use of eplerenone.
+- [Warnings] (See CLINICAL STUDIES: Severe Heart Failure and DOSAGE AND ADMINISTRATION: Severe Heart Failure .) Spironolactone should be used with caution in patients with impaired hepatic function because minor alterations of fluid and electrolyte balance may precipitate hepatic coma.
+- [Precautions] Hyperkalemia may occur in patients with impaired renal function or excessive potassium intake and can cause cardiac irregularities, which may be fatal.
+- [Precautions] Persistent hyperkalemia may require dialysis.
+- [Precautions] Reversible hyperchloremic metabolic acidosis, usually in association with hyperkalemia, has been reported to occur in some patients with decompensated hepatic cirrhosis, even in the presence of normal renal function.
+Source: FDA label for SPIRONOLACTONE (SPL set_id 1c97ce61-8e49-4724-a636-d179479d346c, effective 20211014).
+
+== Sulfamethoxazole and Trimethoprim (Antibiotic) ==
+- [Contraindications] Sulfamethoxazole and trimethoprim tablets are contraindicated in the following situations: known hypersensitivity to trimethoprim or sulfonamides history of drug-induced immune thrombocytopenia with use of trimethoprim and/or sulfonamides documented megaloblastic anemia due to folate deficiency pediatric patients less than 2 months of age marked hepatic damage severe renal insufficiency when renal function status cannot be monitored concomitant administration with dofetilide (see PRECAUTIONS ).
+- [Warnings] Hypersensitivity and Other Serious or Fatal Reactions Fatalities and serious adverse reactions including severe cutaneous adverse reactions (SCARs) including Stevens-Johnson syndrome, toxic epidermal necrolysis, drug reaction with eosinophilia and systemic symptoms (DRESS), acute febrile neutrophilic dermatosis (AFND), acute generalized erythematous pustulosis (AGEP); fulminant hepatic necrosis; agranulocytosis, aplastic anemia and other blood dyscrasias; acute and delayed lung injury; anaphylaxis and circulatory shock have occurred with the administration of sulfamethoxazole and trimethoprim products, including sulfamethoxazole and trimethoprim (see ADVERSE REACTIONS ).
+- [Warnings] A skin rash may be followed by a more severe reaction, such as Stevens-Johnson syndrome, toxic epidermal necrolysis, DRESS, AFND, AGEP, hepatic necrosis, or serious blood disorders (see PRECAUTIONS and ADVERSE REACTIONS ).
+- [Warnings] Signs and symptoms of HLH may include fever, hepatosplenomegaly, rash, lymphadenopathy, neurologic symptoms, cytopenias, high serum ferritin, hypertriglyceridemia, and liver enzyme and coagulation abnormalities.
+- [Precautions] Folate Deficiency Avoid use of sulfamethoxazole and trimethoprim in patients with impaired renal or hepatic function, in those with possible folate deficiency (e.g., the elderly, chronic alcoholics, patients receiving anticonvulsant therapy, patients with malabsorption syndrome, and patients in malnutrition states) and in those with severe allergies or bronchial asthma.
+- [Precautions] Hematological changes indicative of folic acid deficiency may occur in elderly patients or in patients with preexisting folic acid deficiency or kidney failure.
+- [Precautions] Patients with renal dysfunction, liver disease, malnutrition or those receiving high doses of sulfamethoxazole and trimethoprim are particularly at risk.
+- [Precautions] Even treatment with recommended doses may cause hyperkalemia when trimethoprim is administered to patients with underlying disorders of potassium metabolism, with renal insufficiency, or if drugs known to induce hyperkalemia are given concomitantly.
+Source: FDA label for SULFAMETHOXAZOLE AND TRIMETHOPRIM (SPL set_id 41529314-b203-47f4-88dd-5aa57c74985f, effective 20261110).
+
+== Tiotropium (Respiratory) ==
+- [Use in Specific Populations] Patients with moderate to severe renal impairment should be monitored closely for potential anticholinergic side effects ( 2 , 8.6 ) 8.1 Pregnancy Risk Summary The limited human data with tiotropium bromide inhalation powder use during pregnancy are insufficient to inform a drug-associated risk of adverse pregnancy-related outcomes.
+- [Use in Specific Populations] No overall differences in effectiveness were observed among these groups. 8.6 Renal Impairment Patients with moderate to severe renal impairment (creatinine clearance of <60 mL/min) treated with tiotropium bromide inhalation powder should be monitored closely for anticholinergic side effects [see Dosage and Administration ( 2 ), Warnings and Precautions ( 5.6 ), and Clinical Pharmacology ( 12.3 )] . 8.7 Hepatic Impairment The effects of hepatic impairment on the pharmacokinetics of tiotropium were not studied.
+- [Dosage and Administration] However, patients with moderate to severe renal impairment given tiotropium bromide inhalation powder should be monitored closely for anticholinergic effects [see Warnings and Precautions ( 5.6 ), Use in Specific Populations ( 8.5 , 8.6 , 8.7 ), and Clinical Pharmacology ( 12.3 )].
+- [Warnings and Precautions] Instruct patients to consult a physician immediately should any of these signs or symptoms develop. 5.6 Renal Impairment As a predominantly renally excreted drug, patients with moderate to severe renal impairment (creatinine clearance of <60 mL/min) treated with tiotropium bromide inhalation powder should be monitored closely for anticholinergic side effects [see Clinical Pharmacology ( 12.3 )].
+- [Clinical Pharmacology] In vitro experiments with human liver microsomes and human hepatocytes suggest that a fraction of the administered dose (74% of an intravenous dose is excreted unchanged in the urine, leaving 25% for metabolism) is metabolized by cytochrome P450-dependent oxidation and subsequent glutathione conjugation to a variety of Phase II metabolites.
+- [Clinical Pharmacology] In vitro studies using human liver microsomes showed that tiotropium in supra-therapeutic concentrations did not inhibit CYP450 1A1, 1A2, 2B6, 2C9, 2C19, 2D6, 2E1, or 3A4.
+- [Clinical Pharmacology] The renal clearance of tiotropium exceeds the creatinine clearance, indicating secretion into the urine.
+- [Clinical Pharmacology] Specific Populations Geriatric Patients As expected for all predominantly renally excreted drugs, advancing age was associated with a decrease of tiotropium renal clearance (365 mL/min in COPD patients <65 years to 271 mL/min in COPD patients >=65 years).
+Source: FDA label for TIOTROPIUM BROMIDE (SPL set_id 496b38ee-45b6-4bb2-a35e-9023c3b73719, effective 20261031).
+
+== Tramadol (Analgesic/NSAID) ==
+- [Use in Specific Populations] ( 8.2 ) Severe Hepatic or Renal Impairment : Use not recommended.
+- [Use in Specific Populations] Tramadol is known to be substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with impaired renal function.
+- [Use in Specific Populations] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to regularly evaluate renal function. 8.6 Hepatic Impairment Metabolism of tramadol and M1 is reduced in patients with advanced cirrhosis of the liver.
+- [Use in Specific Populations] Tramadol hydrochloride extended-release tablet has not been studied in patients with severe hepatic impairment.
+- [Use in Specific Populations] The limited availability of dose strengths and once daily dosing of tramadol hydrochloride extended-release tablets do not permit the dosing flexibility required for safe use in patients with severe hepatic impairment (Child-Pugh Class C).
+- [Use in Specific Populations] Therefore, tramadol hydrochloride extended-release tablets should not be used in patients with severe hepatic impairment [see Clinical Pharmacology ( 12.3 )] . 8.7 Renal Impairment Impaired renal function results in a decreased rate and extent of excretion of tramadol and its active metabolite, M1.
+- [Use in Specific Populations] Tramadol hydrochloride extended-release tablet has not been studied in patients with severe renal impairment (CLcr < 30 mL/min).
+- [Use in Specific Populations] The limited availability of dose strengths and once daily dosing of tramadol hydrochloride extended-release tablets do not permit the dosing flexibility required for safe use in patients with severe renal impairment (Child-Pugh Class C).
+Source: FDA label for TRAMADOL HYDROCHLORIDE (SPL set_id 16053b28-c759-4914-93e6-2de0afe72445, effective 20260702).
+
+== Trazodone (CNS) ==
+- [Use in Specific Populations] Serotonergic antidepressants have been associated with cases of clinically significant hyponatremia in elderly patients, who may be at greater risk for this adverse reaction [see Warnings and Precautions (5.11) ]. 8.6 Renal Impairment Trazodone has not been studied in patients with renal impairment.
+- [Use in Specific Populations] Trazodone should be used with caution in this population. 8.7 Hepatic Impairment Trazodone has not been studied in patients with hepatic impairment.
+- [Clinical Pharmacology] Metabolism In vitro studies in human liver microsomes show that trazodone is metabolized, via oxidative cleavage, to an active metabolite, m- chlorophenylpiperazine (mCPP) by CYP3A4.
+Source: FDA label for TRAZODONE HYDROCHLORIDE (SPL set_id 295e92a9-bcb0-4d53-ba62-e30020e9834b, effective 20261110).
+
+== Valsartan (Cardiovascular) ==
+- [Use in Specific Populations] Use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces fetal renal function and increases fetal and neonatal morbidity and death.
+- [Use in Specific Populations] Fetal/Neonatal Adverse Reactions Oligohydramnios in pregnant women who use drugs affecting the renin-angiotensin system in the second and third trimesters of pregnancy can result in the following: reduced fetal renal function leading to anuria and renal failure, fetal lung hypoplasia, skeletal deformations, including skull hypoplasia, hypotension and death.
+- [Use in Specific Populations] In neonates with a history of in utero exposure to valsartan, if oliguria or hypotension occurs, support blood pressure and renal perfusion.
+- [Use in Specific Populations] Exchange transfusions or dialysis may be required as a means of reversing hypotension and replacing renal function.
+- [Use in Specific Populations] In children and adolescents with hypertension where underlying renal abnormalities may be more common, renal function and serum potassium should be closely monitored as clinically indicated.
+- [Use in Specific Populations] It is not known whether post-natal use of valsartan, before maturation of renal function is complete, has a long term deleterious effect on the kidney.
+- [Use in Specific Populations] No data are available in pediatric patients either undergoing dialysis or with a glomerular filtration rate less than 30 mL/min/1.73 m 2 . 8.5 Geriatric Use In the controlled clinical trials of valsartan, 1,214 (36.2%) hypertensive patients treated with valsartan were >= 65 years and 265 (7.9%) were >= 75 years.
+- [Use in Specific Populations] There were no notable differences in efficacy or safety between older and younger patients in either trial. 8.6 Renal Impairment Safety and effectiveness of valsartan tablets in patients with severe renal impairment (glomerular filtration rate less than 30 mL/min/1.73 m 2 ) have not been established.
+Source: FDA label for VALSARTAN (SPL set_id 1a8af3d9-4053-4233-82a7-e8c7bc9e302f, effective 20260730).
+
+== Warfarin (Anticoagulant/Antiplatelet) ==
+- [Use in Specific Populations] ( 8.2 ) Renal Impairment: Instruct patients with renal impairment to frequently monitor their INR.
+- [Use in Specific Populations] Consider lower initiation and maintenance doses of warfarin sodium in elderly patients [see Dosage and Administration ( 2.2 , 2.3 )] . 8.6 Renal Impairment Renal clearance is considered to be a minor determinant of anticoagulant response to warfarin.
+- [Use in Specific Populations] No dosage adjustment is necessary for patients with renal impairment.
+- [Use in Specific Populations] Instruct patients with renal impairment taking warfarin to monitor their INR more frequently [see Warnings and Precautions ( 5.4 )] . 8.7 Hepatic Impairment Hepatic impairment can potentiate the response to warfarin through impaired synthesis of clotting factors and decreased metabolism of warfarin.
+- [Dosage and Administration] Determinations of whole blood clotting and bleeding times are not effective measures for monitoring of warfarin sodium tablets therapy. 2.5 Renal Impairment No dosage adjustment is necessary for patients with renal failure.
+- [Dosage and Administration] Monitor INR more frequently in patients with compromised renal function to maintain INR within the therapeutic range [see Warnings and Precautions ( 5.4 ) and Use in Specific Populations ( 8.6 )]. 2.6 Missed Dose The anticoagulant effect of warfarin sodium tablets persists beyond 24 hours.
+- [Warnings and Precautions] ( 5.3 ) Acute kidney injury may occur during episodes of excessive anticoagulation and hematuria.
+- [Warnings and Precautions] Risk factors for bleeding include high intensity of anticoagulation (INR > 4), age greater than or equal to 65, history of highly variable INRs, history of gastrointestinal bleeding, hypertension, cerebrovascular disease, anemia, malignancy, trauma, renal impairment, certain genetic factors [see Clinical Pharmacology ( 12.5 )] , certain concomitant drugs [see Drug Interactions ( 7 )] , and long duration of warfarin therapy.
+Source: FDA label for WARFARIN SODIUM (SPL set_id 21255cd5-3c2e-4574-9620-9347d14256b3, effective 20261105).
+
+== References ==
+1. U.S. Food and Drug Administration. Structured Product Labeling via openFDA Drug Label API: https://api.fda.gov/drug/label.json
+2. Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16(1):31-41.
+3. Pugh RN, Murray-Lyon IM, Dawson JL, Pietroni MC, Williams R. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg. 1973;60(8):646-649.
+4. U.S. FDA. Guidance for Industry: Pharmacokinetics in Patients with Impaired Hepatic Function - Study Design, Data Analysis, and Impact on Dosing and Labeling. 2003.

@@ -1,0 +1,29 @@
+Hypertension - Clinical Summary Guide
+
+Summary of the 2017 ACC/AHA guideline and the 2021 WHO guideline for pharmacological treatment of hypertension in adults
+
+== Blood Pressure Categories (2017 ACC/AHA) ==
+Normal: systolic BP below 120 mm Hg and diastolic BP below 80 mm Hg.
+Elevated: systolic BP 120-129 mm Hg and diastolic BP below 80 mm Hg.
+Stage 1 hypertension: systolic BP 130-139 mm Hg or diastolic BP 80-89 mm Hg.
+Stage 2 hypertension: systolic BP of at least 140 mm Hg or diastolic BP of at least 90 mm Hg.
+Blood pressure should be classified on the average of two or more careful readings obtained on two or more occasions; out-of-office measurement (ambulatory or home BP monitoring) is recommended to confirm the diagnosis and to detect white-coat and masked hypertension.
+
+== When to Start Drug Treatment ==
+WHO 2021: pharmacological treatment is recommended for individuals with a confirmed diagnosis of hypertension and systolic BP of 140 mm Hg or higher or diastolic BP of 90 mm Hg or higher; and for individuals with existing cardiovascular disease and systolic BP of 130-139 mm Hg.
+ACC/AHA 2017: antihypertensive medication is recommended for stage 1 hypertension in patients with clinical cardiovascular disease or an estimated 10-year atherosclerotic cardiovascular disease (ASCVD) risk of 10 percent or higher, and for all adults with stage 2 hypertension. Lifestyle modification (weight loss, DASH-type diet, sodium reduction, potassium enrichment, physical activity, alcohol moderation) is recommended for all patients with elevated BP or hypertension.
+
+== First-Line Drug Classes ==
+Both guidelines recommend initiating treatment with one of three classes: thiazide or thiazide-like diuretics (for example hydrochlorothiazide, chlorthalidone, indapamide), angiotensin-converting enzyme (ACE) inhibitors or angiotensin II receptor blockers (ARBs) (for example lisinopril, losartan, valsartan), or long-acting dihydropyridine calcium channel blockers (for example amlodipine).
+WHO 2021 suggests combination therapy, preferably as a single-pill combination, to improve adherence and persistence. ACC/AHA 2017 recommends initiation with two first-line agents of different classes for stage 2 hypertension when average BP is more than 20/10 mm Hg above target. ACE inhibitors and ARBs should not be used in combination, and both are contraindicated in pregnancy.
+
+== Treatment Targets and Follow-up ==
+WHO 2021: a target BP below 140/90 mm Hg is recommended for all patients with hypertension without comorbidities; a target systolic BP below 130 mm Hg is suggested for patients with known cardiovascular disease, and for high-risk patients with diabetes or chronic kidney disease. Monthly follow-up is suggested after starting or changing medication until patients reach target, then every 3-6 months.
+ACC/AHA 2017: a target below 130/80 mm Hg is recommended for adults with confirmed hypertension and known cardiovascular disease or 10-year ASCVD risk of 10 percent or higher, and is reasonable for lower-risk adults.
+
+== Safety Monitoring Points ==
+Check serum potassium and creatinine/eGFR before and after starting ACE inhibitors, ARBs, mineralocorticoid antagonists (spironolactone) or diuretics. Thiazides can cause hypokalaemia, hyponatraemia and hyperuricaemia; ACE inhibitors can cause cough and angioedema; dihydropyridine calcium channel blockers can cause peripheral oedema. Refer to each drug label in this knowledge base for exact contraindications and dose adjustments.
+
+== References ==
+1. Whelton PK, Carey RM, Aronow WS, et al. 2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. Hypertension. 2018;71:e13-e115.
+2. World Health Organization. Guideline for the pharmacological treatment of hypertension in adults. Geneva: WHO; 2021.

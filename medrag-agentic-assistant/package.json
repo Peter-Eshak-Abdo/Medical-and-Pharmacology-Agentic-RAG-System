@@ -1,0 +1,22 @@
+{
+  "name": "medrag-agentic-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Medical & Pharmacology Agentic RAG assistant (LangChain ReAct + Pinecone + real OpenFDA data)",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "fetch:data": "npm --prefix server run fetch:data",
+    "verify:data": "npm --prefix server run verify:data",
+    "ingest:data": "npm --prefix server run ingest:data",
+    "ingest:real-data": "npm --prefix server run ingest:data",
+    "dev": "concurrently -k -n server,client -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test && npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

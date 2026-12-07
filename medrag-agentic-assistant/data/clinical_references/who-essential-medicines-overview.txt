@@ -1,0 +1,37 @@
+WHO Model List of Essential Medicines - Overview
+
+Clinical reference summary compiled from World Health Organization public documents
+
+== Purpose of the Essential Medicines List ==
+The WHO Model List of Essential Medicines (EML) identifies the minimum medicine needs for a basic health-care system, listing the most efficacious, safe and cost-effective medicines for priority conditions. Essential medicines are those that satisfy the priority health-care needs of a population; they are intended to be available within functioning health systems at all times, in adequate amounts, in appropriate dosage forms, with assured quality, and at prices individuals and the community can afford.
+
+The first Model List was published in 1977. It is updated every two years by the WHO Expert Committee on the Selection and Use of Essential Medicines. A separate Model List of Essential Medicines for Children (EMLc) has been published since 2007. More than 150 countries use the Model List as the basis for national essential medicines lists.
+
+== Selection Criteria ==
+Medicines are selected with due regard to disease prevalence and public health relevance, evidence of clinical efficacy and safety, and comparative costs and cost-effectiveness. The core list presents the minimum medicine needs; the complementary list presents essential medicines for priority diseases that need specialized diagnostic or monitoring facilities, specialist medical care, or specialist training.
+
+A square box symbol indicates that the listed medicine is a representative of a pharmacological class and that therapeutic alternatives within the class may serve as alternatives, as specified in the list (for example, therapeutic alternatives for statins, proton pump inhibitors, ACE inhibitors and SSRIs).
+
+== The 2023 Lists (23rd EML and 9th EMLc) ==
+The 2023 update added 24 medicines to the EML and 15 to the EMLc, bringing the totals to 502 medicines on the EML and 361 on the EMLc. Additions in 2023 included medicines for multiple sclerosis, cancer, infectious diseases and cardiovascular disease, including fixed-dose combination products for cardiovascular disease prevention.
+
+== AWaRe Antibiotic Classification ==
+Since 2017 antibiotics on the EML are grouped into three categories - Access, Watch and Reserve (AWaRe) - to support antimicrobial stewardship. Access antibiotics (for example amoxicillin, amoxicillin with clavulanic acid, doxycycline, cefalexin, nitrofurantoin, sulfamethoxazole with trimethoprim and clindamycin) are first- or second-choice treatments for common infections and should be widely available. Watch antibiotics (for example azithromycin, ciprofloxacin and levofloxacin) have higher resistance potential and should be prioritised for stewardship. Reserve antibiotics are last-resort options for multidrug-resistant infections. WHO set a target that at least 60 percent of total antibiotic consumption at country level should be Access antibiotics.
+
+== Examples of Listed Medicines Relevant to This Knowledge Base ==
+Pain and inflammation: paracetamol (acetaminophen), ibuprofen, acetylsalicylic acid (aspirin).
+Cardiovascular: amlodipine, hydrochlorothiazide, enalapril (ACE inhibitor class representative), losartan, bisoprolol (beta-blocker class representative), furosemide, spironolactone, digoxin, simvastatin (statin class representative).
+Diabetes: metformin, insulin (including long-acting insulin analogues added in 2021), gliclazide (sulfonylurea class representative), empagliflozin (SGLT2 inhibitor class representative, added in 2021).
+Anti-infectives: amoxicillin, amoxicillin + clavulanic acid, azithromycin, ciprofloxacin, doxycycline, cefalexin, sulfamethoxazole + trimethoprim, nitrofurantoin, clindamycin.
+Respiratory: salbutamol (albuterol), budesonide, budesonide + formoterol, tiotropium.
+Gastrointestinal: omeprazole (proton pump inhibitor class representative), ondansetron.
+Blood: warfarin, dabigatran (direct oral anticoagulant class representative, added 2019), enoxaparin (heparin), clopidogrel.
+Endocrine and other: levothyroxine, dexamethasone, prednisolone, fluoxetine (SSRI class representative), lamotrigine.
+Always verify current listing status and therapeutic alternatives at the official WHO eEML database (list.essentialmeds.org).
+
+== References ==
+1. World Health Organization. WHO Model List of Essential Medicines - 23rd List, 2023. Geneva: WHO; 2023 (WHO/MHP/HPS/EML/2023.02).
+2. World Health Organization. WHO Model List of Essential Medicines for Children - 9th List, 2023. Geneva: WHO; 2023.
+3. World Health Organization. The selection and use of essential medicines 2023: Executive summary of the report of the 24th WHO Expert Committee. Geneva: WHO; 2023.
+4. World Health Organization. The WHO AWaRe (Access, Watch, Reserve) antibiotic book. Geneva: WHO; 2022.
+5. WHO Electronic Essential Medicines List (eEML): https://list.essentialmeds.org

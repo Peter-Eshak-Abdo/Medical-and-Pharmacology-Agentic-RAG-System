@@ -1,0 +1,68 @@
+# 05 — Concepts & Viva Guide
+
+This guide maps every concept from the reference video ("How to Build an AI Agent from Scratch", Tariq Elouzeh, `youtube.com/watch?v=Zha_WTPDckI`: Node/Express + LangChain + Pinecone `llama-text-embed-v2` + React + LangSmith Agentic RAG) and from the evaluation rubric to the **exact file, function and line** in this repository. Line numbers refer to the files as delivered; re-check with `grep -n` after edits.
+
+> Note on the reference video: the video page was readable (title, chapters, stack and the linked `agentic-personal-assistant` repository name) but its transcript was not available to the build environment. The architecture was therefore taken from the video's published description and stack (Agentic RAG, LangChain, LangGraph, LangSmith tracing, Pinecone, React, Node, Express, OpenAI) plus the written specification, and extended for the medical domain.
+
+## 1. Concept → code map
+
+| # | Concept | What to say in the viva | Where in code |
+|---|---|---|---|
+| 1 | **LLM** | A large language model predicts the next token. We use it as the agent's "brain" at `temperature: 0` for determinism. The provider is swappable (OpenAI, Gemini, Groq, OpenRouter) behind one factory, so the agent code never changes. | `server/llm.js:34` `createChatModel`; providers & base URLs `llm.js:5-8`; defaults `config.js` `DEFAULT_LLM_MODELS` |
+| 2 | **API keys** | Keys live only in the git-ignored root `.env`; `config.js` is the single reader of `process.env`, validated with zod. Missing keys → degraded mode with a precise message instead of a crash; keys are never sent to the browser or logged; the openFDA key is redacted from stored URLs. | `server/config.js:94` `buildConfig`, `config.js:87` key-per-provider map; `.env.example`; `openfda.js` `redactApiKey`; `routes/health.js` reports *which* key is missing |
+| 3 | **Tokens** | Text is split into sub-word tokens; billing and context limits are in tokens. We count locally with tiktoken `o200k_base` (per message incl. tool-call arguments) for budgeting, and read the provider's exact `usage_metadata` for billing. | `server/tokenCounter.js:12` `countTokens`, `:29` `countMessageTokens`; provider usage summed in `agent.js` (`runAgentTurn`, "Token usage" block) |
+| 4 | **Token cost tracking** | cost = input × price_in + output × price_out (per 1M). Prices are configurable per model. Shown per answer and accumulated per session. | `server/llm.js:11` `PRICING`, `:30` `estimateCostUsd`; session totals `db.js` `updateSessionAfterTurn`; UI `InspectorPanel.jsx` |
+| 5 | **Context window & protection** | The model can only see N tokens. Long consultations would overflow or push key facts out. Our middleware runs before **every** model call in the ReAct loop: compress old tool outputs → stale-KB check → count → fold oldest turns into a *Clinical Session Summary* → last-resort truncation of the current tool output. The current question is never dropped and tool-call/result pairs are never split. | `server/contextManager.js:144` `buildModelContext`; steps at `:168` (stale), `:199` (summarize), `:215` (truncate); middleware `:254` `createContextWindowMiddleware`; summarizer `:112`; tests `server/tests/contextManager.test.js` |
+| 6 | **Embeddings** | An embedding maps text to a vector so that similar meaning ⇒ nearby vectors. Default `llama-text-embed-v2` (1024-d) via Pinecone Inference, as in the video; passages are embedded with `inputType: passage`, questions with `inputType: query` (asymmetric retrieval). We wrote our own class because the library version permanently flips its params to `query`. | `server/embeddings.js:14` `PineconeInferenceEmbeddings`, `:48` `createEmbeddings` |
+| 7 | **Vector database (Pinecone)** | Stores vectors + metadata and does approximate nearest-neighbour search. Serverless index, cosine metric, namespace `medical`. At boot we verify the index exists (or create it), that its **dimension matches** the embedding model, and embed a probe sentence to prove it. | `server/vectorStore.js:26` `init` |
+| 8 | **Cosine similarity** | cos(θ) = A·B / (‖A‖‖B‖); 1 = same direction. Pinecone returns this score for cosine indexes; higher is more relevant. | `vectorStore.js:111` `search` (scores from `similaritySearchWithScore`) |
+| 9 | **Score threshold** | We keep only chunks with cosine ≥ 0.35 (`SCORE_THRESHOLD`), so weak matches never reach the LLM; the tool reports how many were rejected. Fewer irrelevant chunks ⇒ fewer hallucinations and tokens. | `vectorStore.js:118`; tool output "NO_RESULTS … candidates were below the threshold" in `tools.js` |
+| 10 | **Chunking & overlap** | Documents are split per label section into ≤1000-char chunks with 200-char overlap so a sentence cut at a boundary still appears whole in one chunk. We split on word boundaries because LangChain builds overlap from whole splits: sentence/paragraph splits longer than 200 chars silently produce *zero* overlap (we found and tested this). | `server/ingestion.js:201` `createSplitter`, `:212` `chunkSections`; test `server/tests/chunking.test.js` |
+| 11 | **Batch upserts (96)** | Embedding + upsert in batches of 96 = Pinecone Inference's per-request input limit; fewer round-trips, no oversize requests. Deterministic ids `<sourceId>::<chunkIndex>` make re-ingestion idempotent. | `vectorStore.js:86` `upsertDocuments`; `embeddings.js` `PINECONE_EMBED_MAX_BATCH`; ids in `ingestion.js:212` |
+| 12 | **RAG vs Agentic RAG** | Classic RAG always retrieves once then answers. Agentic RAG lets the LLM *decide*: search, list sources, call the live FDA API, search again with a filter, or answer directly (greetings). | `server/agent.js:91` `createAgent({ model, tools, middleware, checkpointer })`; tool policy in `prompts.js:11` |
+| 13 | **ReAct pattern** | Reason → Act (tool call) → Observe (tool result) → repeat → final answer. We capture each step with latency and tokens and display them. Loop bounded by `recursionLimit = 2 × AGENT_MAX_ITERATIONS + 1`. | `agent.js:115` recursion limit; `agent.js:28` `extractReactSteps`; UI `InspectorPanel.jsx` |
+| 14 | **Tools (zod schemas)** | Each tool = name + description + zod schema; the LLM sees the JSON schema and produces validated arguments. | `server/tools.js:11` `searchSchema`, `:82` search tool, `:103` list tool, `:142` live openFDA tool |
+| 15 | **Source attribution** | Every retrieved chunk gets a tag `[S#]` bound to `{file, section, chunkIndex, score, preview}`; the prompt requires a tag on every clinical sentence; the API returns only the cited sources; the UI makes tags clickable to the Source Attribution Cards. | registry in `tools.js:39` `createTools`; `agent.js:57` `citedSources`; UI `MessageBubble.jsx`, `SourceCards.jsx` |
+| 16 | **Memory (MemorySaver / SqliteSaver)** | LangGraph checkpointers persist the agent state per `thread_id` (= session id). `MemorySaver` is RAM-only (lost on restart, as in the video); `SqliteSaver` writes to `data/checkpoints.sqlite`, so conversations survive restarts. | `agent.js:16` `createCheckpointer`; test `server/tests/db.test.js` (restart simulation) |
+| 17 | **Stale-history bug & fix** | Symptom: user asks about drug X → "not found"; user ingests X; asks again → the LLM sees its own earlier "not found" in history and repeats it without searching. Fix: a monotonically increasing `kb_version` (bumped on every ingest/delete) is stored with every user turn; when it changed, the middleware (a) replaces old "not found" answers with a *Superseded* note, (b) injects a **KNOWLEDGE BASE UPDATE** notice into the system prompt, (c) the prompt rule forces a new `search_medical_knowledge_base` call. | `db.js:181` `replaceSource` (bump), `db.js:238` `getUserTurnKbVersions`; `contextManager.js:69` `buildKbStamp`, `:54` `isNotFoundAnswer`, `:168` stale logic; tests "stale-history fix" |
+| 18 | **Observability (LangSmith)** | Tracing is on when `LANGSMITH_TRACING=true` + key: every chain, model and tool call is traced, tagged with provider/KB version/thread id; we return the run id and trace URL. In-app, the Inspector shows the same story live. | `config.js:196` env normalisation; `agent.js` invoke config (`runId`, `tags`, `metadata`); `telemetry.js:5` callback handler, `:50` `getLangSmithRunUrl` |
+| 19 | **Guardrails** | Evidence-only rule, mandatory citations, exact refusal sentence (EN/AR), boxed-warning-first, no personal prescribing, prompt-injection fence (`<tool_evidence>`), disclaimer. | `server/prompts.js` |
+| 20 | **Real data pipeline** | 72 catalogued drugs fetched live from openFDA, best label chosen by scoring, written as JSON + PDF with provenance; reference guides compiled; ≥50 required. | `openfda.js:236` `fetchBestLabel`, `:112` `scoreLabel`, `:191` throttle; `scripts/fetchRealMedicalData.js`; `clinicalReferences.js:145` |
+| 21 | **API engineering** | Express 5 app factory, zod validation, uniform error envelope, rate limits, multer limits. | `app.js:15` limiter, `app.js:46` error handler, `routes/*.js` |
+
+## 2. Likely viva questions (short answers)
+
+1. **Why chunk at all?** Embedding models have input limits (llama-text-embed-v2: 2 048 tokens) and a whole label would average many topics into one vector, ruining similarity. Smaller, section-scoped chunks give precise retrieval and precise citations.
+2. **Why overlap 200?** To avoid losing a fact that straddles a boundary (e.g. "contraindicated in patients with eGFR below 30" split in half).
+3. **Why threshold 0.35 and topK 8?** topK bounds tokens (8 × ~250 tokens ≈ 2 k); threshold removes noise. 0.35 suits llama-text-embed-v2 cosine scores, where unrelated passages typically score clearly lower than on-topic label text; both are configurable.
+4. **Cosine vs dot product vs euclidean?** For normalised vectors they rank identically; cosine is scale-invariant and its score range is easy to threshold.
+5. **What happens when the context is full?** See concept 5; the Inspector's gauge shows usage and counts of compressed/summarised/truncated items.
+6. **How do you prevent hallucination?** Threshold + evidence-only prompt + mandatory `[S#]` + explicit refusal + temperature 0 + only cited sources returned.
+7. **Why an agent instead of plain RAG?** Different questions need different actions (list sources, live API fallback, filtered search, re-search after KB change). The agent picks them.
+8. **What exactly is persisted?** SQLite: sources, chunks, sessions, transcript (with sources/telemetry/steps), KB version, session summary. Checkpoints: full LangGraph state per thread.
+9. **How is cost computed?** Provider-reported tokens × configured per-model prices; summarizer calls included.
+10. **How does Arabic work?** The prompt requires Arabic answers for Arabic questions with English drug names, and English tool queries (the KB is English; the embedding model is multilingual so mixed queries still match). The UI uses `dir="auto"`.
+
+## 3. Verification evidence to show
+
+| Claim | Command / place |
+|---|---|
+| Real data | `data/fetch_report.json`, open any `data/medical_pdfs/*.pdf` (provenance box with set_id + openFDA URL) |
+| Chunk 1000/200 | `npm --prefix server exec vitest run tests/chunking.test.js` |
+| Context protection & stale fix | `npm --prefix server exec vitest run tests/contextManager.test.js` |
+| Persistence | `npm --prefix server exec vitest run tests/db.test.js` |
+| API validation | `npm --prefix server exec vitest run tests/api.test.js` |
+| Index/dimension health | `GET /api/health` → `pinecone.dimensionMatch: true` |
+
+## 4. Demo recording script (≈8 minutes)
+
+1. **Setup (30 s):** show `.env.example` (no secrets), `README.md` 3 steps. Terminal: `npm run dev`. Point at the startup log: provider, embedding model/dimension, Pinecone vector count, memory backend, LangSmith on.
+2. **Real data (45 s):** show `data/fetch_report.json` (≥50 drugs), open `data/medical_pdfs/warfarin.pdf` (boxed warning, provenance). Show `GET /api/health`.
+3. **Knowledge base (30 s):** sidebar counts (docs/chunks/drugs), category groups, FDA/REF badges.
+4. **Agentic RAG (90 s):** click "What are the contraindications of metformin, especially in renal impairment?". Narrate the Inspector: Thought → `search_medical_knowledge_base` with `drugName: Metformin` → Observation with scores → Final. Click `[S1]` to open its card: file, section, chunk n/N, cosine score. Show tokens, cost, latency, context gauge.
+5. **Tool choice (45 s):** ask "Which anticoagulant and antiplatelet drugs are in the knowledge base?" → agent uses `list_ingested_medical_sources`. Ask "hi" → answers directly, no tools.
+6. **Stale-history fix (90 s):** in the same consultation ask about a drug not ingested, e.g. "What is the boxed warning for sacubitril and valsartan?" — if the live tool answers, point out the `[Live OpenFDA API]` label; then use **Fetch & Ingest Real OpenFDA Drug** with `sacubitril and valsartan`; ask again → Inspector shows "KB refreshed", a new search, and citations now from the ingested PDF. (To show the pure "not found → re-search" path, delete a drug's source in the KB panel, ask about it, re-add it via quick-add, ask again.)
+7. **Arabic (30 s):** click the Arabic suggestion; answer in Arabic, English drug names, citations.
+8. **Memory (30 s):** stop and restart the server; reload the page; the consultation and its context are still there; ask a follow-up ("and its dose in elderly patients?").
+9. **Context window (30 s):** set `MAX_CONTEXT_TOKENS=3000` in `.env`, restart, ask 4–5 questions in one consultation: gauge stays under budget and "summarized turns" increases.
+10. **LangSmith (30 s):** click "Open trace": show the run tree (agent → model → tool → model) with tags `kb:<version>` and `provider:<name>`.
