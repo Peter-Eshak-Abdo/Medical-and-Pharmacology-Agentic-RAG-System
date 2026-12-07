@@ -13,7 +13,7 @@ export default function Sidebar({ sessions, activeSessionId, onSelectSession, on
         </div>
         <div>
           <h1 className="text-sm font-semibold text-slate-100">MedRAG Agentic Assistant</h1>
-          <p className="text-[11px] text-slate-500">Clinical pharmacology · ReAct + Pinecone</p>
+          <p className="text-[11px] text-slate-500">Clinical pharmacology · ReAct Agentic RAG</p>
         </div>
       </div>
       <div className="px-3 pt-3">

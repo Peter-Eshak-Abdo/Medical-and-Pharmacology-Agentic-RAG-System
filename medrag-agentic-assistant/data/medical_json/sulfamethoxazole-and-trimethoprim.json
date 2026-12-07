@@ -29,12 +29,12 @@
   ],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sulfamethoxazole%22+AND+openfda.generic_name:%22trimethoprim%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sulfamethoxazole%22+AND+openfda.generic_name:%22trimethoprim%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "41529314-b203-47f4-88dd-5aa57c74985f",
     "labelId": "5ff2d968-e79c-c1e7-e063-6294a90a71f4",
     "version": "8",
     "effectiveTime": "20261110",
-    "retrievedAt": "2026-12-07T17:51:42.961Z",
+    "retrievedAt": "2026-12-07T19:36:46.297Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

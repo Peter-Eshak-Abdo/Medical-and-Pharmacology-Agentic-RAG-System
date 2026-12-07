@@ -21,12 +21,12 @@
   ],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22clopidogrel%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22clopidogrel%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "4cd07a3c-9673-4aa0-b76a-d79df2399ee1",
     "labelId": "551635f0-b343-4400-a464-7544d0e383be",
     "version": "11",
     "effectiveTime": "20261111",
-    "retrievedAt": "2026-12-07T17:52:28.651Z",
+    "retrievedAt": "2026-12-07T19:40:19.615Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

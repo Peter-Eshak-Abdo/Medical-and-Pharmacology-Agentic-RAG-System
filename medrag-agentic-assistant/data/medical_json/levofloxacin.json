@@ -23,12 +23,12 @@
   ],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22levofloxacin%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22levofloxacin%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "46a3c619-b2a3-3f28-e063-6394a90a2309",
     "labelId": "5f1277f5-3786-7683-e063-6394a90acd2e",
     "version": "2",
     "effectiveTime": "20261029",
-    "retrievedAt": "2026-12-07T17:51:40.752Z",
+    "retrievedAt": "2026-12-07T19:36:36.809Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

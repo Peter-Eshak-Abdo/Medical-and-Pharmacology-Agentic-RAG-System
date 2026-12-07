@@ -25,12 +25,12 @@
   ],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22empagliflozin%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22empagliflozin%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "942a82a4-cbbd-4e44-9965-8d03f767912b",
     "labelId": "1d6c5dc8-2da2-4355-bc6b-11cf97a8e6fc",
     "version": "12",
     "effectiveTime": "20261124",
-    "retrievedAt": "2026-12-07T17:51:32.809Z",
+    "retrievedAt": "2026-12-07T19:36:02.082Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

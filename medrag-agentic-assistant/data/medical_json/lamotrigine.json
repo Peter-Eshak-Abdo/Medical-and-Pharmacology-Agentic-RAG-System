@@ -26,12 +26,12 @@
   ],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22lamotrigine%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22lamotrigine%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "20e156df-a2b6-4710-b526-0419cd17dd33",
     "labelId": "cc4537ab-8839-4f4e-a232-0cf7a52d2f39",
     "version": "21",
     "effectiveTime": "20260904",
-    "retrievedAt": "2026-12-07T17:52:14.169Z",
+    "retrievedAt": "2026-12-07T19:38:56.965Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

@@ -19,12 +19,12 @@
   "rxcui": [],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22azithromycin%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22azithromycin%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "12e39d3d-de16-4735-8897-cbf82148a3f5",
     "labelId": "617e36f2-c5f9-b3bd-e063-6394a90af4f0",
     "version": "8",
     "effectiveTime": "20261130",
-    "retrievedAt": "2026-12-07T17:51:37.603Z",
+    "retrievedAt": "2026-12-07T19:36:20.701Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

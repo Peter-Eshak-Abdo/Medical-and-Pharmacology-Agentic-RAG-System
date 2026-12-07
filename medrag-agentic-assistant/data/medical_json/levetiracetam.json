@@ -21,12 +21,12 @@
   ],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22levetiracetam%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22levetiracetam%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "100d7618-b8e6-43f5-a4e2-6fd728de9d3f",
     "labelId": "100d7618-b8e6-43f5-a4e2-6fd728de9d3f",
     "version": "1",
     "effectiveTime": "20260911",
-    "retrievedAt": "2026-12-07T17:52:12.241Z",
+    "retrievedAt": "2026-12-07T19:38:51.843Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

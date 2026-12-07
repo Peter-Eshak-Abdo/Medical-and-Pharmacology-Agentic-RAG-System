@@ -19,12 +19,12 @@
   "rxcui": [],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22quetiapine%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22quetiapine%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "10de1ea8-43ff-4c2d-9094-2ae4f07b7b6d",
     "labelId": "6107501c-e773-0461-e063-6394a90abdfc",
     "version": "1",
     "effectiveTime": "20261124",
-    "retrievedAt": "2026-12-07T17:52:08.721Z",
+    "retrievedAt": "2026-12-07T19:38:37.313Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

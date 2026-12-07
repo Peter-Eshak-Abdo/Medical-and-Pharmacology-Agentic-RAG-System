@@ -14,6 +14,7 @@ export const PRICING = Object.freeze({
   'gpt-5-mini': [0.25, 2.0],
   'gpt-5-nano': [0.05, 0.4],
   'gemini-2.5-flash': [0.3, 2.5],
+  'gemini-3.5-flash-lite': [0.3, 2.5],
   'llama-3.3-70b-versatile': [0.59, 0.79],
   'openai/gpt-4o-mini': [0.15, 0.6],
 });

@@ -22,12 +22,12 @@
   "rxcui": [],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22meloxicam%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22meloxicam%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "14e7472a-24fe-4ae1-abc7-c2972ce8cd74",
     "labelId": "6000f330-f920-b892-e063-6394a90ac443",
     "version": "7",
     "effectiveTime": "20261111",
-    "retrievedAt": "2026-12-07T17:51:51.722Z",
+    "retrievedAt": "2026-12-07T19:37:36.574Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

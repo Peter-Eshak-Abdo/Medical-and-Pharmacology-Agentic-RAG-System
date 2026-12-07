@@ -36,9 +36,10 @@ const EnvSchema = z.object({
   LLM_PRICE_INPUT_PER_1M: z.preprocess(emptyToUndef, z.coerce.number().min(0).optional()),
   LLM_PRICE_OUTPUT_PER_1M: z.preprocess(emptyToUndef, z.coerce.number().min(0).optional()),
 
-  EMBEDDING_PROVIDER: z.preprocess(emptyToUndef, z.enum(['pinecone', 'openai', 'gemini']).default('pinecone')),
+  EMBEDDING_PROVIDER: z.preprocess(emptyToUndef, z.enum(['pinecone', 'openai', 'gemini', 'local']).default('pinecone')),
   EMBEDDING_MODEL: str(),
   EMBEDDING_DIMENSION: int(1024),
+  VECTOR_STORE_BACKEND: z.preprocess(emptyToUndef, z.enum(['pinecone', 'local']).default('pinecone')),
   PINECONE_API_KEY: str(),
   PINECONE_INDEX: z.preprocess(emptyToUndef, z.string().default('medrag-agentic-assistant')),
   PINECONE_NAMESPACE: z.preprocess(emptyToUndef, z.string().default('medical')),
@@ -73,7 +74,7 @@ const EnvSchema = z.object({
 
 const DEFAULT_LLM_MODELS = {
   openai: 'gpt-4o-mini',
-  gemini: 'gemini-2.5-flash',
+  gemini: 'gemini-3.5-flash-lite',
   groq: 'llama-3.3-70b-versatile',
   openrouter: 'openai/gpt-4o-mini',
 };
@@ -82,6 +83,7 @@ const DEFAULT_EMBEDDING_MODELS = {
   pinecone: 'llama-text-embed-v2',
   openai: 'text-embedding-3-small',
   gemini: 'gemini-embedding-001',
+  local: 'Xenova/bge-small-en-v1.5',
 };
 
 const LLM_KEY_BY_PROVIDER = {
@@ -110,7 +112,13 @@ export function buildConfig(env = process.env) {
   const llmKeyName = LLM_KEY_BY_PROVIDER[e.LLM_PROVIDER];
   const llmApiKey = e[llmKeyName];
   const embeddingKeyName =
-    e.EMBEDDING_PROVIDER === 'pinecone' ? 'PINECONE_API_KEY' : e.EMBEDDING_PROVIDER === 'openai' ? 'OPENAI_API_KEY' : 'GOOGLE_API_KEY';
+    e.EMBEDDING_PROVIDER === 'local'
+      ? null
+      : e.EMBEDDING_PROVIDER === 'pinecone'
+        ? 'PINECONE_API_KEY'
+        : e.EMBEDDING_PROVIDER === 'openai'
+          ? 'OPENAI_API_KEY'
+          : 'GOOGLE_API_KEY';
 
   return Object.freeze({
     port: e.PORT,
@@ -124,6 +132,7 @@ export function buildConfig(env = process.env) {
       referencesDir: path.join(dataDir, 'clinical_references'),
       uploadsDir: path.join(dataDir, 'uploads'),
       sqliteFile: path.join(dataDir, 'medrag.sqlite'),
+      vectorsFile: path.join(dataDir, 'vectors.sqlite'),
       checkpointFile: path.join(dataDir, 'checkpoints.sqlite'),
       fetchReport: path.join(dataDir, 'fetch_report.json'),
       clientDist: path.join(PROJECT_ROOT, 'client', 'dist'),
@@ -147,8 +156,9 @@ export function buildConfig(env = process.env) {
       openaiApiKey: e.OPENAI_API_KEY,
       openaiBaseUrl: e.OPENAI_BASE_URL,
       googleApiKey: e.GOOGLE_API_KEY,
-      configured: Boolean(e[embeddingKeyName]),
+      configured: e.EMBEDDING_PROVIDER === 'local' ? true : Boolean(e[embeddingKeyName]),
     }),
+    vectorStore: Object.freeze({ backend: e.VECTOR_STORE_BACKEND }),
     pinecone: Object.freeze({
       apiKey: e.PINECONE_API_KEY,
       index: e.PINECONE_INDEX,

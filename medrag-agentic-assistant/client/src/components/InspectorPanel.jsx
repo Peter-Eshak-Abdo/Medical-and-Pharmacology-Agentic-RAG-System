@@ -47,10 +47,11 @@ function Step({ step }) {
 
 function HealthBlock({ health }) {
   if (!health) return <p className="text-xs text-red-300">The API is not reachable. Start it with npm run dev.</p>;
+  const vecBackendLabel = health.vectorStore?.backend === 'local' ? 'Vector DB' : 'Pinecone';
   const rows = [
     ['LLM', `${health.llm.provider} / ${health.llm.model}`, health.llm.configured, health.llm.missingKey && `missing ${health.llm.missingKey}`],
     ['Embeddings', `${health.embeddings.model} (${health.embeddings.dimension}-d)`, health.embeddings.configured, null],
-    ['Pinecone', `${health.pinecone.index}${health.pinecone.vectorCount != null ? ` · ${health.pinecone.vectorCount.toLocaleString()} vectors` : ''}`, health.pinecone.ready, health.pinecone.error],
+    [vecBackendLabel, `${health.pinecone.index}${health.pinecone.vectorCount != null ? ` · ${health.pinecone.vectorCount.toLocaleString()} vectors` : ''}`, health.pinecone.ready, health.pinecone.error],
     ['Memory', `${health.memory.backend === 'sqlite' ? 'SqliteSaver (persistent)' : 'MemorySaver (RAM)'}`, true, null],
     ['LangSmith', health.langsmith.enabled ? `tracing → ${health.langsmith.project}` : 'tracing off', health.langsmith.enabled, null],
   ];

@@ -24,7 +24,7 @@ const limiter = (windowMs, limit) =>
 export function createApp(services, { rateLimits = { global: 300, chat: 30, ingest: 10 } } = {}) {
   const app = express();
   app.disable('x-powered-by');
-  app.set('trust proxy', 'loopback');
+  app.set('trust proxy', services.config.nodeEnv === 'production' ? 1 : 'loopback');
   app.use(cors({ origin: [services.config.clientOrigin, `http://localhost:${services.config.port}`] }));
   app.use(express.json({ limit: '1mb' }));
 

@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-07T17:51:11.678Z",
+  "startedAt": "2026-12-07T19:33:55.684Z",
   "requested": 72,
   "succeeded": 72,
   "failed": [],
@@ -29,7 +29,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 36522
+      "pdfBytes": 36571
     },
     {
       "slug": "amlodipine",
@@ -54,7 +54,7 @@
         "Clinical Pharmacology",
         "Mechanism of Action"
       ],
-      "pdfBytes": 33763
+      "pdfBytes": 33802
     },
     {
       "slug": "atorvastatin",
@@ -80,7 +80,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 47352
+      "pdfBytes": 47371
     },
     {
       "slug": "losartan",
@@ -107,7 +107,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 40191
+      "pdfBytes": 40215
     },
     {
       "slug": "metoprolol",
@@ -133,7 +133,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 34536
+      "pdfBytes": 34517
     },
     {
       "slug": "hydrochlorothiazide",
@@ -160,7 +160,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 37711
+      "pdfBytes": 37823
     },
     {
       "slug": "furosemide",
@@ -184,7 +184,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 27114
+      "pdfBytes": 27118
     },
     {
       "slug": "rosuvastatin",
@@ -210,7 +210,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 44683
+      "pdfBytes": 44635
     },
     {
       "slug": "simvastatin",
@@ -235,7 +235,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 43630
+      "pdfBytes": 43683
     },
     {
       "slug": "carvedilol",
@@ -261,7 +261,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 49232
+      "pdfBytes": 49230
     },
     {
       "slug": "spironolactone",
@@ -283,7 +283,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 27181
+      "pdfBytes": 27227
     },
     {
       "slug": "digoxin",
@@ -304,7 +304,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 31276
+      "pdfBytes": 31236
     },
     {
       "slug": "valsartan",
@@ -326,7 +326,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 30532
+      "pdfBytes": 30625
     },
     {
       "slug": "diltiazem",
@@ -349,7 +349,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 30375
+      "pdfBytes": 30415
     },
     {
       "slug": "metformin",
@@ -375,7 +375,7 @@
         "Clinical Pharmacology",
         "Mechanism of Action"
       ],
-      "pdfBytes": 31313
+      "pdfBytes": 31335
     },
     {
       "slug": "insulin-glargine",
@@ -401,7 +401,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 28623
+      "pdfBytes": 28647
     },
     {
       "slug": "insulin-lispro",
@@ -427,7 +427,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 34439
+      "pdfBytes": 34481
     },
     {
       "slug": "glipizide",
@@ -453,7 +453,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 30766
+      "pdfBytes": 30751
     },
     {
       "slug": "sitagliptin",
@@ -475,7 +475,7 @@
         "Clinical Pharmacology",
         "Mechanism of Action"
       ],
-      "pdfBytes": 30482
+      "pdfBytes": 30607
     },
     {
       "slug": "empagliflozin",
@@ -501,7 +501,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 47901
+      "pdfBytes": 47941
     },
     {
       "slug": "pioglitazone",
@@ -528,7 +528,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 49728
+      "pdfBytes": 49907
     },
     {
       "slug": "semaglutide",
@@ -555,7 +555,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 50649
+      "pdfBytes": 50634
     },
     {
       "slug": "amoxicillin",
@@ -581,7 +581,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 24693
+      "pdfBytes": 24653
     },
     {
       "slug": "amoxicillin-and-clavulanate",
@@ -607,7 +607,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 35066
+      "pdfBytes": 35091
     },
     {
       "slug": "azithromycin",
@@ -633,7 +633,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 47461
+      "pdfBytes": 47605
     },
     {
       "slug": "ciprofloxacin",
@@ -687,7 +687,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 72412
+      "pdfBytes": 72331
     },
     {
       "slug": "doxycycline",
@@ -708,7 +708,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 25308
+      "pdfBytes": 25333
     },
     {
       "slug": "cephalexin",
@@ -734,7 +734,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 19470
+      "pdfBytes": 19458
     },
     {
       "slug": "sulfamethoxazole-and-trimethoprim",
@@ -758,7 +758,7 @@
         "Clinical Pharmacology",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 41577
+      "pdfBytes": 41598
     },
     {
       "slug": "nitrofurantoin",
@@ -781,7 +781,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 24843
+      "pdfBytes": 24913
     },
     {
       "slug": "clindamycin",
@@ -805,7 +805,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 22901
+      "pdfBytes": 22925
     },
     {
       "slug": "ibuprofen",
@@ -830,7 +830,7 @@
         "Clinical Pharmacology",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 42931
+      "pdfBytes": 42860
     },
     {
       "slug": "acetaminophen",
@@ -857,7 +857,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 31083
+      "pdfBytes": 31087
     },
     {
       "slug": "naproxen",
@@ -884,7 +884,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 58186
+      "pdfBytes": 58188
     },
     {
       "slug": "celecoxib",
@@ -911,7 +911,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 68849
+      "pdfBytes": 68805
     },
     {
       "slug": "diclofenac",
@@ -938,7 +938,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 49818
+      "pdfBytes": 49870
     },
     {
       "slug": "meloxicam",
@@ -964,7 +964,7 @@
         "Clinical Pharmacology",
         "Mechanism of Action"
       ],
-      "pdfBytes": 53493
+      "pdfBytes": 53409
     },
     {
       "slug": "tramadol",
@@ -991,7 +991,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 91544
+      "pdfBytes": 91609
     },
     {
       "slug": "albuterol",
@@ -1017,7 +1017,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 33434
+      "pdfBytes": 33467
     },
     {
       "slug": "montelukast",
@@ -1044,7 +1044,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 49145
+      "pdfBytes": 49298
     },
     {
       "slug": "fluticasone",
@@ -1070,7 +1070,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 47229
+      "pdfBytes": 47372
     },
     {
       "slug": "budesonide-and-formoterol",
@@ -1096,7 +1096,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 87697
+      "pdfBytes": 87722
     },
     {
       "slug": "tiotropium",
@@ -1122,7 +1122,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 29905
+      "pdfBytes": 29932
     },
     {
       "slug": "cetirizine",
@@ -1148,7 +1148,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 29420
+      "pdfBytes": 29453
     },
     {
       "slug": "sertraline",
@@ -1175,7 +1175,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 62087
+      "pdfBytes": 62114
     },
     {
       "slug": "escitalopram",
@@ -1197,7 +1197,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 49500
+      "pdfBytes": 49557
     },
     {
       "slug": "fluoxetine",
@@ -1224,7 +1224,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 81683
+      "pdfBytes": 81702
     },
     {
       "slug": "bupropion",
@@ -1251,7 +1251,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 64752
+      "pdfBytes": 64758
     },
     {
       "slug": "trazodone",
@@ -1278,7 +1278,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 31840
+      "pdfBytes": 31793
     },
     {
       "slug": "quetiapine",
@@ -1305,7 +1305,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 84804
+      "pdfBytes": 84833
     },
     {
       "slug": "alprazolam",
@@ -1332,7 +1332,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 38941
+      "pdfBytes": 38910
     },
     {
       "slug": "gabapentin",
@@ -1358,7 +1358,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 51770
+      "pdfBytes": 51811
     },
     {
       "slug": "levetiracetam",
@@ -1384,7 +1384,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 58832
+      "pdfBytes": 58859
     },
     {
       "slug": "lamotrigine",
@@ -1411,7 +1411,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 110251
+      "pdfBytes": 110270
     },
     {
       "slug": "omeprazole",
@@ -1437,7 +1437,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 70328
+      "pdfBytes": 70358
     },
     {
       "slug": "esomeprazole",
@@ -1463,7 +1463,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 72416
+      "pdfBytes": 72437
     },
     {
       "slug": "pantoprazole",
@@ -1489,7 +1489,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 48026
+      "pdfBytes": 48083
     },
     {
       "slug": "famotidine",
@@ -1515,7 +1515,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 24076
+      "pdfBytes": 24046
     },
     {
       "slug": "ondansetron",
@@ -1541,7 +1541,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 37404
+      "pdfBytes": 37454
     },
     {
       "slug": "warfarin",
@@ -1568,7 +1568,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 42773
+      "pdfBytes": 42734
     },
     {
       "slug": "apixaban",
@@ -1595,7 +1595,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 65411
+      "pdfBytes": 65473
     },
     {
       "slug": "rivaroxaban",
@@ -1622,7 +1622,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 74092
+      "pdfBytes": 74121
     },
     {
       "slug": "dabigatran",
@@ -1649,7 +1649,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 60003
+      "pdfBytes": 59969
     },
     {
       "slug": "enoxaparin",
@@ -1676,7 +1676,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 51975
+      "pdfBytes": 51926
     },
     {
       "slug": "clopidogrel",
@@ -1703,7 +1703,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 30833
+      "pdfBytes": 30849
     },
     {
       "slug": "aspirin",
@@ -1730,7 +1730,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 90717
+      "pdfBytes": 90755
     },
     {
       "slug": "levothyroxine",
@@ -1757,7 +1757,7 @@
         "Mechanism of Action",
         "Pharmacokinetics"
       ],
-      "pdfBytes": 35658
+      "pdfBytes": 35651
     },
     {
       "slug": "methimazole",
@@ -1779,7 +1779,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 14752
+      "pdfBytes": 14783
     },
     {
       "slug": "prednisone",
@@ -1801,7 +1801,7 @@
         "Geriatric Use",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 51761
+      "pdfBytes": 51773
     },
     {
       "slug": "dexamethasone",
@@ -1824,7 +1824,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 32822
+      "pdfBytes": 32833
     },
     {
       "slug": "alendronate",
@@ -1845,7 +1845,7 @@
         "Overdosage",
         "Clinical Pharmacology"
       ],
-      "pdfBytes": 39892
+      "pdfBytes": 39894
     }
   ],
   "references": [
@@ -1874,6 +1874,6 @@
       "pdfBytes": 103036
     }
   ],
-  "finishedAt": "2026-12-07T17:52:33.082Z",
+  "finishedAt": "2026-12-07T19:40:37.584Z",
   "openFdaRequests": 72
 }

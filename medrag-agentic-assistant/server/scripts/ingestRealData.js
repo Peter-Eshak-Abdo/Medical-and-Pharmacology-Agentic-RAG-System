@@ -12,11 +12,11 @@ const { pdfDir, jsonDir, referencesDir, sqliteFile } = config.paths;
 const vectorStore = new MedicalVectorStore(config);
 const status = await vectorStore.init();
 if (!status.ready) {
-  console.error(`Pinecone/embeddings not ready: ${status.error}`);
-  console.error('Set PINECONE_API_KEY (and the embedding key) in .env - see README.md.');
+  console.error(`Vector store (${config.vectorStore.backend}) / embeddings not ready: ${status.error}`);
   process.exit(1);
 }
-console.log(`Pinecone index "${config.pinecone.index}" ready (dimension ${status.indexDimension}, ${status.metric}); ${status.vectorCount ?? 0} vectors in namespace "${config.pinecone.namespace}".`);
+const storeLabel = config.vectorStore.backend === 'local' ? 'Local SQLite vector store' : `Pinecone index "${config.pinecone.index}"`;
+console.log(`${storeLabel} ready (dimension ${status.indexDimension}, ${status.metric}); ${status.vectorCount ?? 0} vectors.`);
 const db = openDatabase(sqliteFile);
 
 const listPdfs = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.pdf')).sort() : []);
@@ -58,5 +58,6 @@ for (const [i, job] of jobs.entries()) {
 
 await vectorStore.refreshStats();
 console.log(`\nIngested ${jobs.length} documents, ${totalChunks} chunks in ${((Date.now() - started) / 1000).toFixed(1)} s.`);
-console.log(`Knowledge base version ${db.getKbVersion()}; Pinecone namespace "${config.pinecone.namespace}" now holds ${vectorStore.status.vectorCount} vectors (stats are eventually consistent).`);
+console.log(`Knowledge base version ${db.getKbVersion()}; ${config.vectorStore.backend} vector store now holds ${vectorStore.status.vectorCount} vectors.`);
+vectorStore.close?.();
 db.close();

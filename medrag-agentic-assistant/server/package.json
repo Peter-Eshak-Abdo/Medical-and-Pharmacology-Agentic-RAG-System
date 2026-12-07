@@ -3,19 +3,20 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "main": "src/index.js",
+  "main": "index.js",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "dev": "node --watch src/index.js",
-    "start": "node src/index.js",
+    "dev": "node --watch index.js",
+    "start": "node index.js",
     "fetch:data": "node scripts/fetchRealMedicalData.js",
     "ingest:data": "node scripts/ingestRealData.js",
     "verify:data": "node scripts/verifyData.js",
     "test": "vitest run"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
     "@langchain/core": "^1.5.2",
     "@langchain/google-genai": "^2.3.8",
     "@langchain/langgraph": "^1.7.7",

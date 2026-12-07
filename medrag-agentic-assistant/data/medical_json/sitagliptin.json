@@ -19,12 +19,12 @@
   "rxcui": [],
   "provenance": {
     "source": "openFDA Drug Label API (FDA Structured Product Labeling)",
-    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sitagliptin%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25",
+    "queryUrl": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sitagliptin%22+AND+openfda.product_type:%22HUMAN%20PRESCRIPTION%20DRUG%22&limit=25&api_key=REDACTED",
     "setId": "327a798d-fb6b-4045-b9df-24acb130efb8",
     "labelId": "259b7a2d-c0f8-4749-8cac-08ad60e0b608",
     "version": "6",
     "effectiveTime": "20261125",
-    "retrievedAt": "2026-12-07T17:51:31.759Z",
+    "retrievedAt": "2026-12-07T19:35:57.635Z",
     "disclaimer": "Source: openFDA (U.S. Food and Drug Administration) Drug Label API. openFDA disclaimer: \"Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.\" Label text is reproduced from FDA Structured Product Labeling without modification of clinical content."
   },
   "sections": [

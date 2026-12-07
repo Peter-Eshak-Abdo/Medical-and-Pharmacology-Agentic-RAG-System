@@ -27,7 +27,8 @@ const server = app.listen(config.port, () => {
   console.log(`MedRAG API listening on http://localhost:${config.port}`);
   console.log(`  LLM:        ${config.llm.provider}/${config.llm.model} ${config.llm.configured ? '(configured)' : `(MISSING ${config.llm.apiKeyName})`}`);
   console.log(`  Embeddings: ${config.embeddings.provider}/${config.embeddings.model} (${config.embeddings.dimension}-d)`);
-  console.log(`  Pinecone:   index "${config.pinecone.index}" ${status.ready ? `ready, ${status.vectorCount ?? 0} vectors in namespace "${config.pinecone.namespace}"` : `NOT READY - ${status.error}`}`);
+  const vecLabel = config.vectorStore.backend === 'local' ? 'VectorDB:   local SQLite (cosine)' : `Pinecone:   index "${config.pinecone.index}"`;
+  console.log(`  ${vecLabel} ${status.ready ? `ready, ${status.vectorCount ?? 0} vectors` : `NOT READY - ${status.error}`}`);
   console.log(`  Memory:     ${config.memory.backend}  |  LangSmith: ${config.langsmith.enabled ? `on (${config.langsmith.project})` : 'off'}`);
   console.log(`  KB version: ${db.getKbVersion()} (${db.getKbTotals().documents} documents)`);
 });
@@ -35,6 +36,7 @@ const server = app.listen(config.port, () => {
 const shutdown = (signal) => {
   console.log(`\n${signal} received, shutting down`);
   server.close(() => {
+    vectorStore.close?.();
     db.close();
     process.exit(0);
   });
