@@ -24,9 +24,9 @@
 | **البيئة واللغة** | Node.js (>=22), JavaScript (ESM) | تشغيل السيرفر والسكريبتات بدون Build TypeScript |
 | **السيرفر والـ API** | Express 5, Zod, Multer, Express-Rate-Limit, CORS | بناء REST API، التحقق من المدخلات، رفع الملفات، وحماية من الضغط الزائد |
 | **الـ Agent والـ AI** | LangChain v1 (`createAgent`), LangGraph | بناء حلقة ReAct، إدارة الأدوات، وحفظ حالة المحادثات |
-| **الـ LLMs المدعومة** | OpenAI (`gpt-4o-mini`), Gemini (`gemini-2.5-flash`), Groq (`llama-3.3-70b-versatile`), OpenRouter | "عقل" الـ Agent؛ كلها شغالة بـ `temperature: 0` عشان الإجابات تكون دقيقة وثابتة |
-| **الـ Embeddings** | Pinecone Inference (`llama-text-embed-v2`, 1024-d) *(أو OpenAI / Gemini)* | تحويل النصوص والأسئلة لمتجهات (Vectors) للبحث بالمعنى |
-| **قاعدة المتجهات** | Pinecone Serverless (`cosine`, namespace `medical`) | تخزين الـ Chunks والبحث عن أقرب نتائج دلالياً |
+| **الـ LLMs المدعومة** | OpenAI (`gpt-4o-mini`), Gemini (`gemini-3.5-flash-lite`), Groq (`llama-3.3-70b-versatile`), OpenRouter | "عقل" الـ Agent؛ كلها شغالة بـ `temperature: 0` عشان الإجابات تكون دقيقة وثابتة |
+| **الـ Embeddings** | محلي (`Xenova/bge-small-en-v1.5`, 384-d) أو Pinecone Inference (`llama-text-embed-v2`, 1024-d) أو OpenAI / Gemini | تحويل النصوص والأسئلة لمتجهات (Vectors) للبحث بالمعنى |
+| **قاعدة المتجهات** | SQLite محلي (`data/vectors.sqlite`) أو Pinecone Serverless (`cosine`) | تخزين الـ Chunks والبحث عن أقرب نتائج دلالياً (`VECTOR_STORE_BACKEND=local` أو `pinecone`) |
 | **قاعدة البيانات المحلية** | SQLite (`better-sqlite3` v13) | حفظ سجل المصادر، الـ Chunks، الجلسات، الرسائل، ونسخة قاعدة المعرفة (`kb_version`)، وكمان Checkpoints بتاعة LangGraph |
 | **حساب التوكنز** | `js-tiktoken` (`o200k_base`) | حساب عدد التوكنز محلياً قبل إرسالها للموديل لحماية الـ Context Window |
 | **معالجة الملفات** | `pdf-parse` v2, `pdfkit`, `csv-parse` | قراءة ملفات PDF/CSV/JSON/TXT، وتوليد ملفات PDF منظمة لنشرات الأدوية |
@@ -88,7 +88,7 @@
 - `clinical_references/`: 4 ملفات مراجع سريرية (بصيغتي TXT و PDF).
 - `fetch_report.json`: تقرير آخر عملية سحب من OpenFDA.
 - `uploads/`: نسخ من الملفات اللي المستخدم رفعها من الواجهة.
-- `medrag.sqlite` و `checkpoints.sqlite`: قواعد بيانات التشغيل.
+- `medrag.sqlite` و `vectors.sqlite` و `checkpoints.sqlite`: قواعد بيانات التشغيل.
 
 ---
 

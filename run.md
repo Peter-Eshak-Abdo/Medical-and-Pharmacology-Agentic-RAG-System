@@ -6,7 +6,7 @@ cp .env.example .env
 npm run install:all
 npm run fetch:data
 npm run verify:data
-npm run ingest:data
+npm run ingest:data لسة
 npm run dev
 ```
 

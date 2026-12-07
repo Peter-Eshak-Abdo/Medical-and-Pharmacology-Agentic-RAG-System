@@ -11,7 +11,19 @@ cp .env.example .env
 
 ---
 
-## 1. مفتاح Pinecone (`PINECONE_API_KEY`) — **إجباري**
+## 1. مفتاح Pinecone (`PINECONE_API_KEY`) — **إجباري فقط لو هتستخدم Pinecone**
+
+> **ملاحظة:** لو موقع `app.pinecone.io` مش بيفتح عندك أو مش حابب تستخدم Pinecone، المشروع بيدعم دلوقتي التشغيل المحلي بالكامل (**Local SQLite Vector Store + Local Embeddings**) من غير مفتاح Pinecone خالص وبدون أي حدود استهلاك للـ Embeddings:
+> ```env
+> VECTOR_STORE_BACKEND=local
+> EMBEDDING_PROVIDER=local
+> EMBEDDING_MODEL=Xenova/bge-small-en-v1.5
+> EMBEDDING_DIMENSION=384
+> SCORE_THRESHOLD=0.55
+> ```
+> ساعتها هتحتاج فقط مفتاح الـ LLM (زي `GOOGLE_API_KEY`) ومش هتحتاج `PINECONE_API_KEY`. (والمشروع مضبوط عندك على الوضع المحلي ده بالفعل).
+
+لو عايز تستخدم Pinecone السحابي:
 
 المشروع بيستخدم Pinecone كقاعدة بيانات متجهة (Vector DB)، وكمان بيستخدم خدمة **Pinecone Inference** (`llama-text-embed-v2`) كـ Embedding افتراضي، يعني المفتاح ده هيشغلك الاثنين مع بعض.
 
