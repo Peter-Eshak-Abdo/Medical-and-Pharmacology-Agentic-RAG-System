@@ -41,6 +41,8 @@ export function createApp(services, { rateLimits = { global: 300, chat: 30, inge
   if (fs.existsSync(path.join(dist, 'index.html'))) {
     app.use(express.static(dist));
     app.get(/^(?!\/api\/).*/, (_req, res) => res.sendFile(path.join(dist, 'index.html')));
+  } else {
+    app.get('/', (_req, res) => res.json({ status: 'ok', service: 'medrag-api', health: '/api/health' }));
   }
 
   // Central error handler -> { error: { code, message, details? } }

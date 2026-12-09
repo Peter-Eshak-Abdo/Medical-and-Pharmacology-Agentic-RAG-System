@@ -19,7 +19,8 @@ export function chatRouter(services) {
   r.post('/', async (req, res) => {
     const parsed = ChatBody.safeParse(req.body);
     if (!parsed.success) throw new AppError('VALIDATION_ERROR', 'Invalid chat request', { details: zodDetails(parsed.error) });
-    const { config: cfg, db, vectorStore } = services;
+    const { config: cfg, db, vectorStore, vectorStoreInit } = services;
+    if (vectorStoreInit) await vectorStoreInit;
     if (!cfg.llm.configured) throw new AppError('SERVICE_NOT_CONFIGURED', `LLM not configured: set ${cfg.llm.apiKeyName} for LLM_PROVIDER=${cfg.llm.provider}`);
     if (!vectorStore.status.ready) throw new AppError('SERVICE_NOT_CONFIGURED', `Vector store not ready: ${vectorStore.status.error}`);
 

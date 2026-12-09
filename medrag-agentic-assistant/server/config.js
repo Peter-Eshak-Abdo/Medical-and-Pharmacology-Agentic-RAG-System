@@ -21,7 +21,9 @@ const bool = (def) =>
   }, z.boolean());
 
 const EnvSchema = z.object({
-  PORT: int(3001),
+  PORT: z.preprocess(emptyToUndef, z.coerce.number().int().positive().optional()),
+  HOST: z.preprocess(emptyToUndef, z.string().default('0.0.0.0')),
+  RENDER: bool(false),
   CLIENT_ORIGIN: z.preprocess(emptyToUndef, z.string().default('http://localhost:5173')),
   DATA_DIR: z.preprocess(emptyToUndef, z.string().default('data')),
   NODE_ENV: z.preprocess(emptyToUndef, z.string().default('development')),
@@ -121,7 +123,8 @@ export function buildConfig(env = process.env) {
           : 'GOOGLE_API_KEY';
 
   return Object.freeze({
-    port: e.PORT,
+    port: e.PORT ?? (e.RENDER ? 10000 : 3001),
+    host: e.HOST,
     clientOrigin: e.CLIENT_ORIGIN,
     nodeEnv: e.NODE_ENV,
     paths: Object.freeze({

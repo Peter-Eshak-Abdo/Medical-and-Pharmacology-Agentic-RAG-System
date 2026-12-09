@@ -39,7 +39,8 @@ const upload = multer({
   },
 });
 
-const requireVectorStore = (services) => {
+const requireVectorStore = async (services) => {
+  if (services.vectorStoreInit) await services.vectorStoreInit;
   if (!services.vectorStore.status.ready) {
     throw new AppError('SERVICE_NOT_CONFIGURED', `Vector store not ready: ${services.vectorStore.status.error}`);
   }
@@ -53,7 +54,7 @@ export function ingestRouter(services) {
     if (!fields.success) throw new AppError('VALIDATION_ERROR', 'Invalid upload fields', { details: zodDetails(fields.error) });
     const files = req.files ?? [];
     if (files.length === 0) throw new AppError('VALIDATION_ERROR', 'No files uploaded (multipart field "files")');
-    requireVectorStore(services);
+    await requireVectorStore(services);
     fs.mkdirSync(services.config.paths.uploadsDir, { recursive: true });
 
     const ingested = [];
@@ -80,7 +81,7 @@ export function ingestRouter(services) {
   r.post('/openfda', async (req, res) => {
     const body = OpenFdaBody.safeParse(req.body ?? {});
     if (!body.success) throw new AppError('VALIDATION_ERROR', 'Invalid request', { details: zodDetails(body.error) });
-    requireVectorStore(services);
+    await requireVectorStore(services);
     const catalogEntry = findCatalogEntry(body.data.drugName);
     const entry = catalogEntry ?? entryFromName(body.data.drugName, body.data.category ?? 'Uncategorized');
     if (body.data.category) entry.category = body.data.category;

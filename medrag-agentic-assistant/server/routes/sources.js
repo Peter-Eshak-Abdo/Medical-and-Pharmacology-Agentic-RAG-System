@@ -20,6 +20,7 @@ export function sourcesRouter(services) {
     const p = IdParams.safeParse(req.params);
     if (!p.success) throw new AppError('VALIDATION_ERROR', 'Invalid source id', { details: zodDetails(p.error) });
     if (!services.db.getSource(p.data.id)) throw new AppError('NOT_FOUND', `Source "${p.data.id}" not found`);
+    if (services.vectorStoreInit) await services.vectorStoreInit;
     if (!services.vectorStore.status.ready) throw new AppError('SERVICE_NOT_CONFIGURED', `Vector store unavailable: ${services.vectorStore.status.error}`);
     res.json(await deleteSource(p.data.id, services));
   });

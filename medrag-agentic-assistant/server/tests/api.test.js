@@ -39,6 +39,17 @@ beforeAll(async () => {
 });
 
 describe('GET /api/health', () => {
+  it('responds 200 on GET / when client/dist is absent', async () => {
+    const apiOnlyApp = createApp({
+      ...services,
+      config: {
+        ...services.config,
+        paths: { ...services.config.paths, clientDist: path.join(services.config.paths.dataDir, 'missing-dist') },
+      },
+    });
+    const res = await request(apiOnlyApp).get('/').expect(200);
+    expect(res.body).toEqual({ status: 'ok', service: 'medrag-api', health: '/api/health' });
+  });
   it('reports degraded status and what is missing', async () => {
     const res = await request(app).get('/api/health').expect(200);
     expect(res.body.status).toBe('degraded');
@@ -135,5 +146,15 @@ describe('tool zod schemas', () => {
     expect(liveSchema.safeParse({ drugName: 'rivaroxaban', sections: ['boxed_warning'] }).success).toBe(true);
     expect(liveSchema.safeParse({ drugName: 'rivaroxaban', sections: ['not_a_section'] }).success).toBe(false);
     expect(listSchema.safeParse({ category: 'Antidiabetic' }).success).toBe(true);
+  });
+});
+
+describe('host and port config defaults', () => {
+  it('binds 0.0.0.0 and defaults to 3001 locally or 10000 on Render', () => {
+    expect(buildConfig({}).host).toBe('0.0.0.0');
+    expect(buildConfig({}).port).toBe(3001);
+    expect(buildConfig({ RENDER: 'true' }).port).toBe(10000);
+    expect(buildConfig({ RENDER: 'true', PORT: '' }).port).toBe(10000);
+    expect(buildConfig({ RENDER: 'true', PORT: '4000' }).port).toBe(4000);
   });
 });
