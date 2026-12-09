@@ -36,6 +36,8 @@ export function createApp(services, { rateLimits = { global: 300, chat: 30, inge
   app.use('/api/sessions', sessionsRouter(services));
   app.use('/api', (req, _res, next) => next(new AppError('NOT_FOUND', `No route ${req.method} ${req.originalUrl}`)));
 
+  app.get('/healthz', (_req, res) => res.json({ status: 'ok', service: 'medrag-api', health: '/api/health' }));
+
   // Production: serve the built React client.
   const dist = services.config.paths.clientDist;
   if (fs.existsSync(path.join(dist, 'index.html'))) {

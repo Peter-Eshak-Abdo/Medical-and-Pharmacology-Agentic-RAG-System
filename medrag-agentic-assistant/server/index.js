@@ -33,6 +33,9 @@ const server = app.listen(config.port, config.host, () => {
   console.log(`  Memory:     ${config.memory.backend}  |  LangSmith: ${config.langsmith.enabled ? `on (${config.langsmith.project})` : 'off'}`);
   console.log(`  KB version: ${db.getKbVersion()} (${db.getKbTotals().documents} documents)`);
 });
+// Match Render's load balancer idle timeout to prevent intermittent 502s.
+server.keepAliveTimeout = 120_000;
+server.headersTimeout = 120_000;
 
 // Initialize the vector store asynchronously after binding the port so PaaS port checks (e.g. Render) succeed immediately.
 vectorStoreInit = vectorStore.init().then((status) => {
